@@ -1,0 +1,3193 @@
+{
+  "date": "2026-12-01",
+  "total": 100,
+  "imageReviewed": 98,
+  "active": 97,
+  "withdrawn": 3,
+  "redistributable": 0,
+  "scope": "每条检查代表图；Behance 按项目记录，非项目内所有分图；2条未取得图像，不能称为100张均看图完成。",
+  "items": [
+    {
+      "id": "behance:130104109",
+      "title": "Menswear Collection Portfolio",
+      "sourceUrl": "https://www.behance.net/gallery/130104109/Signature-Menswear-Collection-Portfolio",
+      "status": "active",
+      "types": [
+        "look",
+        "tops",
+        "pants",
+        "outerwear"
+      ],
+      "styles": [
+        "retro",
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/130104109/Signature-Menswear-Collection-Portfolio",
+        "composition": "reference-sheet",
+        "note": "短款蓝色夹克配短裤；设计开发板含和服领与复古男装元素，不代表已核实历史年代",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:138023743",
+      "title": "STREETWEAR DESIGN COLLECTION",
+      "sourceUrl": "https://www.behance.net/gallery/138023743/STREETWEAR-DESIGN-COLLECTION",
+      "status": "active",
+      "types": [
+        "look",
+        "tops",
+        "pants",
+        "skirt",
+        "shoes",
+        "outerwear"
+      ],
+      "styles": [
+        "street",
+        "casual"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/138023743/STREETWEAR-DESIGN-COLLECTION",
+        "composition": "multi-look",
+        "note": "黑白街头系列插画，宽松裤装、短上衣、裙装及厚底鞋，多套设计拼版",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/8abb95138023743.621646bf98478.png"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:197179965",
+      "title": "Capsule collection - design of luxury dresses",
+      "sourceUrl": "https://www.behance.net/gallery/197179965/Capsule-collection-design-of-luxury-dresses",
+      "status": "active",
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "minimal"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/197179965/Capsule-collection-design-of-luxury-dresses",
+        "composition": "multi-look",
+        "note": "六套黑色贴身连衣裙设计，露肩、肩带与镂空变化，含技术视图",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/d9137b197179965.662bba5d52809.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:253886329",
+      "title": "FASHION DESIGN, ILLUSTRATION | Clothing Collection",
+      "sourceUrl": "https://www.behance.net/gallery/253886329/FASHION-DESIGN-ILLUSTRATION-Clothing-Collection",
+      "status": "active",
+      "types": [
+        "look",
+        "tops",
+        "pants",
+        "skirt",
+        "onepiece",
+        "outerwear",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "retro",
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/253886329/FASHION-DESIGN-ILLUSTRATION-Clothing-Collection",
+        "composition": "reference-sheet",
+        "note": "酒红毛绒外套、格纹裙装、束身上衣和长靴，附面料与配色板",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/cc792d253886329.6a75e1ae5d0a2.jpeg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:6391391",
+      "title": "Workwear",
+      "sourceUrl": "https://www.behance.net/gallery/6391391/Workwear",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "workwear"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/6391391/Workwear",
+        "composition": "moodboard",
+        "note": "工装书籍封面含反光背心、靴与手套，为多物件图形排版",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/e2b7296391391.560be077d0940.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:103976739",
+      "title": "Workwear",
+      "sourceUrl": "https://www.behance.net/gallery/103976739/Workwear",
+      "status": "active",
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "workwear"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/103976739/Workwear",
+        "composition": "reference-sheet",
+        "note": "白色和藏蓝色连体工作服正背技术图，两种配色",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/5b18f5103976739.5f58df7d1ed6a.png"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:247941371",
+      "title": "fashion design womenswear collection SS26",
+      "sourceUrl": "https://www.behance.net/gallery/247941371/fashion-design-womenswear-collection-SS26",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "accessories"
+      ],
+      "styles": [
+        "minimal"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/247941371/fashion-design-womenswear-collection-SS26",
+        "composition": "reference-sheet",
+        "note": "黑色无袖长裙，胸腰镂空与蜻蜓形腰饰，正背与细节拼版",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:237601803",
+      "title": "Womenswear collection",
+      "sourceUrl": "https://www.behance.net/gallery/237601803/Womenswear-collection",
+      "status": "active",
+      "types": [
+        "tops",
+        "outerwear",
+        "pants",
+        "accessories"
+      ],
+      "styles": [
+        "gothic",
+        "street"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/237601803/Womenswear-collection",
+        "composition": "moodboard",
+        "note": "黑红服装灵感拼贴，针织短上衣、花卉与蕾丝、深色裤装；非单一造型",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/95403f237601803.69047ad9f0e99.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:151998641",
+      "title": "menswear collection fw 21-22",
+      "sourceUrl": "https://www.behance.net/gallery/151998641/menswear-collection-fw-21-22",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "accessories"
+      ],
+      "styles": [
+        "minimal",
+        "techwear"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/151998641/menswear-collection-fw-21-22",
+        "composition": "moodboard",
+        "note": "黑色连帽外套与遮面针织头套、灰黑面料板，仅按可见服装分类",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/11d839151998641.631651c989bcd.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:249014921",
+      "title": "Monochrome Luxury Streetwear Collection",
+      "sourceUrl": "https://www.behance.net/gallery/249014921/Monochrome-Luxury-Streetwear-Collection",
+      "status": "active",
+      "types": [
+        "tops",
+        "accessories"
+      ],
+      "styles": [
+        "street",
+        "minimal"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/249014921/Monochrome-Luxury-Streetwear-Collection",
+        "composition": "cropped",
+        "note": "黑白连帽衫与白色棒球帽，上半身照片",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/949484249014921.69fe13068308c.png"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "pinterest:3d0565bd3df8dd36840a",
+      "title": "The Office Outfit Everyone Will Be Copying in 2026 💼✨ | Chic, Professional & Effortlessly Stylish",
+      "sourceUrl": "https://www.pinterest.com/kfanaboutique/girls-fashion-find/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "business",
+        "casual"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/2e/25/cd/2e25cdc2b96cff39f765412bd2af74d6.jpg",
+        "composition": "single",
+        "note": "奶油色针织翻领上衣、棕色宽裤与白色运动鞋",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:ce5992f0ca1101622b01",
+      "title": "Minimal Everyday office Outfit for Women | Chic Casual Look",
+      "sourceUrl": "https://www.pinterest.com/youreverydayoutfitinspo/_quick_creates/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "minimal",
+        "business"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/bf/d0/a7/bfd0a7b17fe1cc233f5c1cfe2846a015.jpg",
+        "composition": "single",
+        "note": "黑色贴身针织衫、灰色九分裤与黑色踝靴",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:c68dd512297864b29b79",
+      "title": "10 Chic Office Outfit Ideas: Smart Workwear Looks for Every Professional Style",
+      "sourceUrl": "https://www.pinterest.com/fashionstyleflare/outfit-office/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "shoes"
+      ],
+      "styles": [
+        "minimal",
+        "casual"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/e8/a2/8c/e8a28c344af2e0fec80f8dadaf49dd43.jpg",
+        "composition": "single",
+        "note": "黑色高领毛衣与棕色宽松九分裤",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:62744ffcc5729714fe0d",
+      "title": "Classy Spring Workwear 2026 – Light & Aesthetic Business Casual Outfits Women",
+      "sourceUrl": "https://www.pinterest.com/zorvianix/classy-spring-workwear-2026/",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "tops",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "retro",
+        "casual"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/3a/b8/f5/3ab8f512a19f6dece15c27c15ba4fa41.jpg",
+        "composition": "single",
+        "note": "绿色格纹西装、翻边牛仔裤与棕色乐福鞋",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:58e7385072501498ab9c",
+      "title": "Women’s Office Outfits: Chic & Stylish Workwear Ideas for 2026",
+      "sourceUrl": "https://www.pinterest.com/fifadas973/womens-office-outfits-chic-stylish-workwear/",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "tops",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "minimal",
+        "business"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/6d/01/98/6d01982b91ad56c44017e9840bc1ffa1.jpg",
+        "composition": "single",
+        "note": "米色短开衫、白色上衣与黑色宽裤",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:024ff1c5ef4f80aefcdc",
+      "title": "27 Spring Office Outfits for Women 2025: Casual, Classy, and Business-Ready Work Ideas",
+      "sourceUrl": "https://www.pinterest.com/kmgeorge4/work-outfits/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "minimal",
+        "business"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/01/f1/5b/01f15bf91d1bad0fadb914b165dd1143.png",
+        "composition": "single",
+        "note": "黑毛衣叠白衬衫、黑色九分裤",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:54dcd25f9478622ef7db",
+      "title": "29 Stylish Fall Work Outfits That Elevate Your Office Wardrobe",
+      "sourceUrl": "https://www.pinterest.com/ItsAllBeeLifestyle/work-corporate-wear/",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "tops",
+        "pants",
+        "shoes"
+      ],
+      "styles": [
+        "casual",
+        "retro"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/02/db/0e/02db0e5efa138a7cdcd07ff6a2a07f67.jpg",
+        "composition": "single",
+        "note": "棕灰色宽大西装、白上衣与蓝色阔腿牛仔裤",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:6d936e453b12f57d65c3",
+      "title": "Style Inspo: Workwear",
+      "sourceUrl": "https://www.pinterest.com/lifewithjazzblog/my-instagram/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "accessories"
+      ],
+      "styles": [
+        "minimal",
+        "business"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/d0/fc/b1/d0fcb1d51d349c695f426031c8d7535f.png",
+        "composition": "flatlay",
+        "note": "服装平铺搭配，灰毛衣、白T恤、黑宽裤与手袋",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:8419441da3c9cc50aea6",
+      "title": "10 Chic Workwear Outfit Ideas for Women | Elegant Office Fashion | Business Casual Style",
+      "sourceUrl": "https://www.pinterest.com/WardrobeandWallls/minimalist-fashion-outfits/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "skirt",
+        "outerwear",
+        "shoes"
+      ],
+      "styles": [
+        "business",
+        "minimal"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/74/78/0c/74780cf5f7c4e774905dc8814dd4e7e5.png",
+        "composition": "multi-look",
+        "note": "十套通勤搭配拼图，衬衫、裤装、西装与铅笔裙",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:f87dabf7e256066be4fa",
+      "title": "30 Office Outfits Aesthetic Ideas for Modern Workdays",
+      "sourceUrl": "https://www.pinterest.com/preview_sewmamasew_com/_inspo/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "business",
+        "minimal"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/93/30/ab/9330abff51e878ea807a8cbc91db8161.jpg",
+        "composition": "single",
+        "note": "灰色针织背心叠白衬衫与黑裤，含 sewmamasew.com 水印",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "behance:6964333",
+      "title": "Character Design ( game project )",
+      "sourceUrl": "https://www.behance.net/gallery/6964333/Character-Design-%28-game-project-%29",
+      "status": "active",
+      "types": [
+        "armor"
+      ],
+      "styles": [
+        "cyber",
+        "techwear"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/6964333/Character-Design-%28-game-project-%29",
+        "composition": "single",
+        "note": "金银色机械全身护甲，蓝色发光节点",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:129938161",
+      "title": "Squid Game | Costume Concept",
+      "sourceUrl": "https://www.behance.net/gallery/129938161/Squid-Game-Costume-Concept",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "accessories"
+      ],
+      "styles": [
+        "street",
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/129938161/Squid-Game-Costume-Concept",
+        "composition": "reference-sheet",
+        "note": "黑色连帽连体服、粉色文字印花与遮面，多角度服装方案；图中文字标明非商业概念",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:29255995",
+      "title": "Power armor suit. 3d character",
+      "sourceUrl": "https://www.behance.net/gallery/29255995/Power-armor-suit-3d-character",
+      "status": "active",
+      "types": [
+        "armor",
+        "accessories"
+      ],
+      "styles": [
+        "cyber",
+        "techwear"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/29255995/Power-armor-suit-3d-character",
+        "composition": "reference-sheet",
+        "note": "黑色未来动力护甲及青色面罩头盔，胸像正背视图",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:53946365",
+      "title": "Set of rpg fantasy armor",
+      "sourceUrl": "https://www.behance.net/gallery/53946365/Set-of-rpg-fantasy-armor",
+      "status": "active",
+      "types": [
+        "armor",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/53946365/Set-of-rpg-fantasy-armor",
+        "composition": "multi-look",
+        "note": "八套幻想护甲部件，含头盔、胸甲、腿甲与靴",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:15125705",
+      "title": "Concept Art 2014",
+      "sourceUrl": "https://www.behance.net/gallery/15125705/Concept-Art-2014",
+      "status": "active",
+      "types": [
+        "armor",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy",
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/15125705/Concept-Art-2014",
+        "composition": "cropped",
+        "note": "角状头盔与华丽东方武者肩胸甲，人物半身",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:41299033",
+      "title": "Death Priestess",
+      "sourceUrl": "https://www.behance.net/gallery/41299033/Death-Priestess",
+      "status": "active",
+      "types": [
+        "armor",
+        "skirt",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy",
+        "gothic"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/41299033/Death-Priestess",
+        "composition": "single",
+        "note": "骨骼与宝石胸甲肩饰、深色垂片裙装，实体角色装扮，含摄影水印",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:163390625",
+      "title": "3D character and costume design",
+      "sourceUrl": "https://www.behance.net/gallery/163390625/3D-character-and-costume-design",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "tops",
+        "accessories"
+      ],
+      "styles": [
+        "street",
+        "cyber"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/163390625/3D-character-and-costume-design",
+        "composition": "cropped",
+        "note": "红色宽大连帽外套、白色束身短上衣与墨镜，3D角色上半身",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:172186385",
+      "title": "2D Game Art - Armor Design",
+      "sourceUrl": "https://www.behance.net/gallery/172186385/2D-Game-Art-Armor-Design",
+      "status": "active",
+      "types": [
+        "armor"
+      ],
+      "styles": [
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/172186385/2D-Game-Art-Armor-Design",
+        "composition": "reference-sheet",
+        "note": "绿金色精灵胸甲设计与过程图",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:20466669",
+      "title": "Game character costume design",
+      "sourceUrl": "https://www.behance.net/gallery/20466669/Game-character-costume-design",
+      "status": "active",
+      "types": [
+        "tops",
+        "skirt",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/20466669/Game-character-costume-design",
+        "composition": "single",
+        "note": "紫金色短上衣、短裙、帽饰与系带鞋，夸张比例游戏角色",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:237517805",
+      "title": "Kingslayer Queen Portrait",
+      "sourceUrl": "https://www.behance.net/gallery/237517805/Kingslayer-Queen-Portrait",
+      "status": "active",
+      "types": [
+        "armor",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy",
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/237517805/Kingslayer-Queen-Portrait",
+        "composition": "cropped",
+        "note": "戴冠女王与肩甲插画印刷品照片，仅见半身造型",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "pinterest:65fb0f713084f97c91cf",
+      "title": "several different types of clothing for people to wear on their body and chest, all in brown",
+      "sourceUrl": "https://www.pinterest.com/amaurthot/aes-character/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "outerwear",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/15/33/6c/15336c5c9c26051b23ed1d15a4439f87.jpg",
+        "composition": "multi-look",
+        "note": "六套带扣棕色皮革质感冒险服装拼图",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:6b1281b7df1ab951921a",
+      "title": "Armor Drawing, Warrior Concept Art, Fantasy Art Warrior, Dungeons And Dragons Characters, Knight Art, Knight Armor, Medieval Armor, Fantasy Armor, Arte Dell'ill",
+      "sourceUrl": "https://www.pinterest.com/Butterflyyy972/badasss/",
+      "status": "active",
+      "types": [
+        "armor",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy",
+        "gothic"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/c3/db/6d/c3db6d218fff007ead0bc0cfaf4a6149.jpg",
+        "composition": "reference-sheet",
+        "note": "黑色板甲、锁子甲与封闭头盔参考表",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:615e05f02eced8777029",
+      "title": "Detailed Dragon Scale Costume, Blue Dragon Scale Armor Set, Fantasy Blue Armor Design, Fantasy Game Character Inspiration, Medieval Cosplay Outfit Ideas, Detail",
+      "sourceUrl": "https://www.pinterest.com/dalyl1917/drawing-references/",
+      "status": "active",
+      "types": [
+        "armor",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/21/b0/84/21b084289e48fe42772caaa360f77065.jpg",
+        "composition": "reference-sheet",
+        "note": "蓝色鳞甲、束身衣、长靴与拆分装备参考表",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:6feb44adc9678faa496f",
+      "title": "the armor is designed to look like it could be used in an upcoming video game",
+      "sourceUrl": "https://www.pinterest.com/pizzajackpot211/animaciontexturasbocetos/",
+      "status": "active",
+      "types": [
+        "armor",
+        "outerwear",
+        "shoes"
+      ],
+      "styles": [
+        "fantasy",
+        "gothic"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/c4/c1/7f/c4c17f4a313db508af393fb1dae1d32a.png",
+        "composition": "reference-sheet",
+        "note": "黑色尖刺肩甲与层叠长外套，正背面参考表",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:0adadac0b2c4ddb27649",
+      "title": "a paper model of a man in brown clothing and boots, with several other items",
+      "sourceUrl": "https://www.pinterest.com/cesuros/outfit/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "cape",
+        "armor",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/a5/97/6e/a5976ec81b5e0d0213954887f379dd6d.jpg",
+        "composition": "reference-sheet",
+        "note": "棕色兜帽冒险服与轻型肩甲参考表",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:4c7ce0b3c72e997b2537",
+      "title": "an image of a costume design for a character from the video game overwatching",
+      "sourceUrl": "https://www.pinterest.com/ailamaya/mode/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "cape",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy",
+        "gothic"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/05/cc/53/05cc531c513ecbd4cc6d5a31cac9f5ce.jpg",
+        "composition": "reference-sheet",
+        "note": "藏蓝金色兜帽长外套、护腕与靴参考表，含作者水印",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:2ae221f8a6d25c5a41b1",
+      "title": "an image of a woman dressed in armor",
+      "sourceUrl": "https://www.pinterest.com/ajskeeter2003/_quick_saves/",
+      "status": "active",
+      "types": [
+        "armor",
+        "cape",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/9c/0b/38/9c0b38422a0340a09e9c1c1a431b0d2b.jpg",
+        "composition": "single",
+        "note": "白金色胸甲、白色长披风",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:6c3165ceb692bdc2e68a",
+      "title": "a woman dressed in gold and green armor",
+      "sourceUrl": "https://www.pinterest.com/mwnathv/trollhunters/",
+      "status": "active",
+      "types": [
+        "armor",
+        "shoes"
+      ],
+      "styles": [
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/ab/43/50/ab4350a39d77dbbd31cd94c8823a77f6.png",
+        "composition": "single",
+        "note": "金绿配色贴身全身板甲",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:81fca98a0c3ac0dc0c02",
+      "title": "Chinese Emperor Armor, Traditional Chinese Armour, Black Myth Wukong Outfit, Chinese Warrior Armor, Ancient Chinese Outfit, Traditional Armor, China Armor, Medi",
+      "sourceUrl": "https://www.pinterest.com/ngcvincent/black-myth-wukong/",
+      "status": "active",
+      "types": [
+        "tops",
+        "skirt",
+        "armor",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy",
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/c4/9e/3e/c49e3eaf1c6eb9516ec85cf1d6f14fc9.jpg",
+        "composition": "single",
+        "note": "白色交领上衣、青绿龙纹衣片与雕塑肩甲，含小红书水印",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:19d3b87f217a78002fc6",
+      "title": "an animated character dressed in medieval clothing and holding two masks on his head, standing next to each other",
+      "sourceUrl": "https://www.pinterest.com/gbrybr22/_quick_creates/",
+      "status": "active",
+      "types": [
+        "armor",
+        "cape",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy",
+        "gothic"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/36/6c/9a/366c9a8ccedea2a12efdbc5b6e23a1a6.png",
+        "composition": "single",
+        "note": "深色哥特披风、宽檐帽、遮面及多个面具",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "behance:99824083",
+      "title": "Avant-Garde Fashion Editorial June 22, 2020",
+      "sourceUrl": "https://www.behance.net/gallery/99824083/Avant-Garde-Fashion-Editorial-June-22-2020",
+      "status": "active",
+      "types": [
+        "tops",
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/99824083/Avant-Garde-Fashion-Editorial-June-22-2020",
+        "composition": "multi-look",
+        "note": "串珠头饰、雕塑状网格领饰，两个人像样本拼版",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:205997101",
+      "title": "Ballooned Couture",
+      "sourceUrl": "https://www.behance.net/gallery/205997101/Ballooned-Couture",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "shoes"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/205997101/Ballooned-Couture",
+        "composition": "single",
+        "note": "浅蓝色气球般泡泡体积裙与高跟鞋",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:248121843",
+      "title": "Grotesque Silhouettes",
+      "sourceUrl": "https://www.behance.net/gallery/248121843/Grotesque-Silhouettes",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde",
+        "cyber"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/248121843/Grotesque-Silhouettes",
+        "composition": "single",
+        "note": "荧光绿几何结构服装、银色刀片形装饰与绿色靴",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:47681029",
+      "title": "Space Age Cinderella - Wearable Art",
+      "sourceUrl": "https://www.behance.net/gallery/47681029/Space-Age-Cinderella-Wearable-Art",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "tops",
+        "skirt"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/47681029/Space-Age-Cinderella-Wearable-Art",
+        "composition": "reference-sheet",
+        "note": "透明棱角肩部外套、抹胸与杂志拼贴短裙，正背拼图",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:52617063",
+      "title": "Avant Garde Fashion Concept - Couture Menswear",
+      "sourceUrl": "https://www.behance.net/gallery/52617063/Avant-Garde-Fashion-Concept-Couture-Menswear",
+      "status": "active",
+      "types": [
+        "look",
+        "tops",
+        "pants",
+        "outerwear"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/52617063/Avant-Garde-Fashion-Concept-Couture-Menswear",
+        "composition": "moodboard",
+        "note": "纸筒卷曲体积的男装概念，结构化肩部与裤腿；同时含装置灵感",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/51b05052617063.597bfadfa7c36.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:33558153",
+      "title": "Avant Garde Fashion",
+      "sourceUrl": "https://www.behance.net/gallery/33558153/Avant-Garde-Fashion",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde",
+        "gothic"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/33558153/Avant-Garde-Fashion",
+        "composition": "single",
+        "note": "黑色落地雕塑感挂脖长裙及夸张头饰",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:22161995",
+      "title": "The Fashion of Architecture",
+      "sourceUrl": "https://www.behance.net/gallery/22161995/The-Fashion-of-Architecture-",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/22161995/The-Fashion-of-Architecture-",
+        "composition": "moodboard",
+        "note": "建筑形、笼架和几何镂空连衣裙灵感拼贴，多来源设计",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:184776849",
+      "title": "A Wearable Art Project - NID DP 1",
+      "sourceUrl": "https://www.behance.net/gallery/184776849/A-Wearable-Art-Project-NID-DP-1",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/184776849/A-Wearable-Art-Project-NID-DP-1",
+        "composition": "installation",
+        "note": "人台上的蓝白波浪肌理短裙及编织附件展示；源于海浪灵感的可穿戴艺术项目",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/759539184776849.6557b52231684.jpeg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:12423905",
+      "title": "Wearable Art",
+      "sourceUrl": "https://www.behance.net/gallery/12423905/Wearable-Art",
+      "status": "active",
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/12423905/Wearable-Art",
+        "composition": "single",
+        "note": "人台上的白纸折扇与玫瑰结结构短裙",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:38074535",
+      "title": "INSIDE Experimental Fashion Collection",
+      "sourceUrl": "https://www.behance.net/gallery/38074535/INSIDE-Experimental-Fashion-Collection",
+      "status": "active",
+      "types": [
+        "outerwear"
+      ],
+      "styles": [
+        "avantgarde",
+        "minimal"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/38074535/INSIDE-Experimental-Fashion-Collection",
+        "composition": "back-view",
+        "note": "黑色膨胀袖及膝外套背面",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "pinterest:dc93f73393484f623145",
+      "title": "Metamorphosis Dress, Wearable Art Fashion Show, Wearable Fashion, Saturn Dress, Jewel Dresses, Creative Looks, Costume Fashion Design, Fashion Design Ideas, Uni",
+      "sourceUrl": "https://www.pinterest.com/CeydaKandazCrafts/costume/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/5d/ac/ce/5dacce1b65dd9a3513a0c9a132ce7dfe.jpg",
+        "composition": "single",
+        "note": "黑色裙装与珍珠结构装饰",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:a7ed12e62aad1c721814",
+      "title": "a black and gold dress on display in front of a gray background",
+      "sourceUrl": "https://www.pinterest.com/olamidezainab449/modest-fashion-outfits/",
+      "status": "active",
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "avantgarde",
+        "gothic"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/68/b0/22/68b0221b51b4dadd0a91e54dc7f8af7a.jpg",
+        "composition": "single",
+        "note": "灰色兜帽长裙，图中标有 AI 修改字样",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:f55d5a44cd52ac7b907f",
+      "title": "stylish dress,,",
+      "sourceUrl": "https://www.pinterest.com/zeroaurahub/lkg/",
+      "status": "active",
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "avantgarde",
+        "minimal"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/88/09/2a/88092a0386743a5de845beba630ba65b.jpg",
+        "composition": "single",
+        "note": "象牙白雕塑感裙装",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:5643cff4049530d13dbe",
+      "title": "a woman in a white dress made out of paper and string, standing on a stage",
+      "sourceUrl": "https://www.pinterest.com/studiosvenja/wow-2014-isolda/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde",
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/ae/7a/15/ae7a15238d39d71a4a0c017c9d3a5e76.jpg",
+        "composition": "single",
+        "note": "白色树枝形头饰与裙装",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:d318442decf812169b59",
+      "title": "a woman in white is holding plates on a rack",
+      "sourceUrl": "https://www.pinterest.com/hidee1976/little-bits-of-flowery-goodness/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "pants",
+        "shoes"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/03/c8/6d/03c86df1aa059509939ece73da3f7d2a.jpg",
+        "composition": "single",
+        "note": "笼架刺绣圆片结构与靴",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:56952501ebfc06e0748d",
+      "title": "a white vase sitting on top of a table next to a wall covered in metal art",
+      "sourceUrl": "https://www.pinterest.com/nellabrindisi/collane-%C3%A8-borse-floreali-e-artistiche/",
+      "status": "active",
+      "types": [
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/a8/df/fe/a8dffe15138e66ecf9e578269e11307c.jpg",
+        "composition": "single",
+        "note": "独立颈部装饰，仅作为配饰参考",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:b76389d2972f8cb22887",
+      "title": "a woman standing in front of a colorful object",
+      "sourceUrl": "https://www.pinterest.com/theyellowjackbee/fashionology/",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "skirt"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/45/d7/e3/45d7e355b3b93d66570f23fe9243ec90.jpg",
+        "composition": "single",
+        "note": "荧光格纹夹克与裙装",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:e6dea26bd063af65c9ef",
+      "title": "Traditional Fashion Design Ideas, Fashion Clothes Dress, Burberry Designs, Clothing Images Design, Fashion Designs Dress, Building Dress, Coffin Couture Outfit,",
+      "sourceUrl": "https://www.pinterest.com/patrycia0098/fashion/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "accessories",
+        "shoes"
+      ],
+      "styles": [
+        "avantgarde",
+        "gothic"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/0a/e9/fb/0ae9fb10b14b7999e5c9c5fee58e5e6a.jpg",
+        "composition": "single",
+        "note": "黑棕褶皱长裙",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:e59bbaea60cb435126ce",
+      "title": "a woman in black dress with pearls on her neck",
+      "sourceUrl": "https://www.pinterest.com/lexiea2/pearls-and-black-lace/",
+      "status": "active",
+      "types": [
+        "accessories",
+        "tops"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/06/fc/4a/06fc4a6a00ecd344bce8ac6ed49fedad.jpg",
+        "composition": "single",
+        "note": "珍珠雕塑领饰，仅作为配饰参考",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:0299261de84e12ff11f2",
+      "title": "a mannequin's head is covered in fake eyeballs",
+      "sourceUrl": "https://www.pinterest.com/adelmofu10/_quick_saves/",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "skirt"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/00/e7/67/00e76723079023d954f93b78a90e5a7f.jpg",
+        "composition": "single",
+        "note": "眼睛图案外套与红色针织裙",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "behance:901562",
+      "title": "CINDERELLA by Rossini | costume design",
+      "sourceUrl": "https://www.behance.net/gallery/901562/CINDERELLA-by-Rossini-costume-design",
+      "status": "active",
+      "types": [
+        "look",
+        "onepiece",
+        "tops",
+        "pants",
+        "outerwear",
+        "accessories"
+      ],
+      "styles": [
+        "retro",
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/901562/CINDERELLA-by-Rossini-costume-design",
+        "composition": "moodboard",
+        "note": "歌剧服装角色板，多套长裙、外套与裤装草图，拼贴尺寸较小不细分材质",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/6130745652655.56023b66dfaa9.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:3772736",
+      "title": "OTHELLO COSTUME DESIGN",
+      "sourceUrl": "https://www.behance.net/gallery/3772736/OTHELLO-COSTUME-DESIGN",
+      "status": "active",
+      "types": [
+        "armor",
+        "cape",
+        "onepiece",
+        "accessories"
+      ],
+      "styles": [
+        "traditional",
+        "retro"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/3772736/OTHELLO-COSTUME-DESIGN",
+        "composition": "single",
+        "note": "手绘男子胸甲、长袍与大披风，装饰扣与垂坠褶皱",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/05651f29316024.5605532a74c06.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:72190467",
+      "title": "Costume Abigaille for opera “Nabucco” Giuseppe Verdi",
+      "sourceUrl": "https://www.behance.net/gallery/72190467/Costume-Abigaille-for-opera-Nabucco-Giuseppe-Verdi",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy",
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/72190467/Costume-Abigaille-for-opera-Nabucco-Giuseppe-Verdi",
+        "composition": "reference-sheet",
+        "note": "高领尖肩舞台长裙与高头饰设计，附黑金红面料样本",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/b3bf8d72190467.5bdf606e425c4.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:90382569",
+      "title": "L'ELISIR D'AMORE | Set & costume design",
+      "sourceUrl": "https://www.behance.net/gallery/90382569/LELISIR-DAMORE-Set-costume-design",
+      "status": "withdrawn",
+      "types": [
+        "unknown"
+      ],
+      "styles": [
+        "unknown"
+      ],
+      "review": {
+        "status": "source-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/90382569/LELISIR-DAMORE-Set-costume-design",
+        "composition": "unavailable",
+        "note": "来源页显示“我们无法找到该页面”，无法逐图复核，已撤下等待重新关联",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "来源不可用，无法取得授权证据。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:100342737",
+      "title": "Theatre & Costume Design",
+      "sourceUrl": "https://www.behance.net/gallery/100342737/Theatre-Costume-Design",
+      "status": "active",
+      "types": [
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde",
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/100342737/Theatre-Costume-Design",
+        "composition": "cropped",
+        "note": "封面为黄色假发与蝴蝶头饰的人像，后续已检查内页是角色文字介绍；仅对可见头饰分类，不推测整套服装",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/273fe6100342737.5f06d455781d4.png"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:26927015",
+      "title": "L'Avare by Molière",
+      "sourceUrl": "https://www.behance.net/gallery/26927015/-lavare-by-moliere",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "retro",
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/26927015/-lavare-by-moliere",
+        "composition": "reference-sheet",
+        "note": "酒红短上衣、白袖、棕色短裤与长靴，蛛网状领饰，手杖与面料样本",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/880c8626927015.5635e2b1d0897.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:94871569",
+      "title": "TEATRO ALLA SCALA BALLET SCHOOL | Costume design",
+      "sourceUrl": "https://www.behance.net/gallery/94871569/TEATRO-ALLA-SCALA-BALLET-SCHOOL-Costume-design",
+      "status": "withdrawn",
+      "types": [
+        "unknown"
+      ],
+      "styles": [
+        "unknown"
+      ],
+      "review": {
+        "status": "source-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/94871569/TEATRO-ALLA-SCALA-BALLET-SCHOOL-Costume-design",
+        "composition": "unavailable",
+        "note": "页面未取得任何服装图，无法逐图复核或核实转载许可，暂撤下等待来源恢复",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "来源不可用，无法取得授权证据。"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:83738261",
+      "title": "costumes and set design",
+      "sourceUrl": "https://www.behance.net/gallery/83738261/costumes-and-set-design",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "onepiece",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy",
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/83738261/costumes-and-set-design",
+        "composition": "reference-sheet",
+        "note": "黑色高领、纹样紧身上衣、灯笼裤与长裙两套舞台设计，宽檐头饰与网罩",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/d5766383738261.5d45b1f685f82.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:162342617",
+      "title": "Theatrical Costume Designs: Part 1",
+      "sourceUrl": "https://www.behance.net/gallery/162342617/Theatrical-Costume-Designs-Part-1",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "cape"
+      ],
+      "styles": [
+        "fantasy",
+        "gothic"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/162342617/Theatrical-Costume-Designs-Part-1",
+        "composition": "reference-sheet",
+        "note": "蓝绿色破边兜帽披风、棕黄层叠裙装，含色卡与面料样本",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/79648d162342617.63d3e7f42b774.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:162295709",
+      "title": "Theatrical Costume Designs: Part 2",
+      "sourceUrl": "https://www.behance.net/gallery/162295709/Theatrical-Costume-Designs-Part-2",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "accessories"
+      ],
+      "styles": [
+        "fantasy",
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/162295709/Theatrical-Costume-Designs-Part-2",
+        "composition": "reference-sheet",
+        "note": "埃及元素装饰领与紫蓝鱼尾式舞台裙装，红发为设计人物特征；附轮廓图",
+        "licenseStatus": "reserved",
+        "licenseReview": "作品页项目版权栏明确显示 © All Rights Reserved；未获额外转载授权。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/7fb5a0162295709.63d31771d5306.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "All Rights Reserved",
+        "evidenceUrl": "https://www.behance.net/gallery/162295709/Theatrical-Costume-Designs-Part-2",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "pinterest:29a66f70e6d489475cc4",
+      "title": "two people dressed in costumes on stage",
+      "sourceUrl": "https://www.pinterest.com/artifexfactory/costumes-period-vintage/",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde",
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/18/b9/98/18b9983e6a3fe2af1fa4e1a2ba167f41.jpg",
+        "composition": "multi-look",
+        "note": "两套红色几何狐狸舞台服，尾巴与帽饰",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:5e82e260369cd38e2520",
+      "title": "The Prince of the Pagodas",
+      "sourceUrl": "https://www.pinterest.com/jaydreamz19/roh-royal-ballet-uk/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "cape",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "retro",
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/4d/ea/cf/4deacf4b61a41809da7a19c0a76ebce7.jpg",
+        "composition": "single",
+        "note": "金色披风、粉橙色上衣与短裤，冠饰；含摄影版权水印",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:71aed101a2cc89d42294",
+      "title": "a group of mannequins dressed in red and white are standing next to each other",
+      "sourceUrl": "https://www.pinterest.com/theeradonak4484/%E0%B8%A5%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%96%E0%B8%B2%E0%B8%9B%E0%B8%95%E0%B8%A2-%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9A%E0%B8%97-28/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/7b/38/d9/7b38d94177a7740e1c905f7a5d57b0cc.jpg",
+        "composition": "multi-look",
+        "note": "五套白裙、红面纱与白眼罩舞台造型",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:14ac913c38f441f1a761",
+      "title": "a man dressed in red is holding a rose",
+      "sourceUrl": "https://www.pinterest.com/lmsu950479/%EA%B3%B5%EB%AA%A8/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "cape",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "retro",
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/0b/2d/2f/0b2d2f68a47ab40859cdcbdcc9cffa39.jpg",
+        "composition": "single",
+        "note": "酒红膨胀短裤、刺绣上衣、拉夫领与羽毛帽",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:0e02619ce98845c37774",
+      "title": "some people are standing in the grass with masks on their heads",
+      "sourceUrl": "https://www.pinterest.com/giulipi_/scacco-al-re/",
+      "status": "withdrawn",
+      "types": [
+        "unknown"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/bf/7f/f4/bf7ff426b8d4fa4716102bd027fa82b3.jpg",
+        "composition": "non-outfit",
+        "note": "长杆上的大型面具与布条，为木偶道具而非可穿服装，已撤下",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:6aa3d3cab0f38d8dd65b",
+      "title": "a man in a suit and tie standing on a stage with his hands in his pockets",
+      "sourceUrl": "https://www.pinterest.com/sacmusicals/broadway-at-music-circus-production-photos/",
+      "status": "active",
+      "types": [
+        "suit",
+        "outerwear",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "retro"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/3c/92/e4/3c92e4868290c59dd16b3cb521921c05.jpg",
+        "composition": "single",
+        "note": "橙色格纹马甲裤装、棕色西装与帽",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:c1d7ae94574991237129",
+      "title": "two men in costume standing next to each other",
+      "sourceUrl": "https://www.pinterest.com/prueclark1/group-show/",
+      "status": "active",
+      "types": [
+        "tops",
+        "pants",
+        "skirt",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/60/4d/8d/604d8d70e8191cc85e4c1a5bc64be9b8.jpg",
+        "composition": "multi-look",
+        "note": "两套黑白条纹夸张舞台服与头饰",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:7d909256543068be778d",
+      "title": "Military Costume Inspiration, Raf Costume, Bowery Brigade Costume, Hamlet Machine, Military Costume Design Inspiration, Retro Military Costume Design, Creative ",
+      "sourceUrl": "https://www.pinterest.com/rockinpug/eht-ynoclab/",
+      "status": "active",
+      "types": [
+        "outerwear"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/18/11/fc/1811fc64abbd55828178f7702659d8d8.jpg",
+        "composition": "single",
+        "note": "多层外套前片构成的军绿夹克与徽章",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:0f19f95b1e726b40ec03",
+      "title": "three orange shirts hanging from hooks in a dark room with light coming through the window",
+      "sourceUrl": "https://www.pinterest.com/28day_later/my-photo/",
+      "status": "active",
+      "types": [
+        "look",
+        "tops",
+        "onepiece"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/48/38/c1/4838c19c9b203c26a5e54668b85a1c0b.jpg",
+        "composition": "installation",
+        "note": "空衣服悬挂的舞台装置，非单一穿着角色",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:4c746bffd035bc913f6a",
+      "title": "a man holding an umbrella on stage in front of a dark background with light spots",
+      "sourceUrl": "https://www.pinterest.com/paulinerosie/blanche/",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/e6/05/99/e605993a1248fd4ef592ec28d801ec5b.jpg",
+        "composition": "single",
+        "note": "无头舞台幻术造型，花纹外套、伞与帽鞋",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "behance:22344653",
+      "title": "\"Whisk\" Standing Collar",
+      "sourceUrl": "https://www.behance.net/gallery/22344653/Whisk-Standing-Collar",
+      "status": "active",
+      "types": [
+        "tops",
+        "accessories"
+      ],
+      "styles": [
+        "traditional",
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/22344653/Whisk-Standing-Collar",
+        "composition": "cropped",
+        "note": "白色束身衣与透明蕾丝立领，胸像摄影，历史元素现代演绎",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/3b440c22344653.5631171a85794.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:7224849",
+      "title": "historical costume from paper",
+      "sourceUrl": "https://www.behance.net/gallery/7224849/historical-costume-from-paper",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "accessories"
+      ],
+      "styles": [
+        "traditional",
+        "avantgarde"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/7224849/historical-costume-from-paper",
+        "composition": "single",
+        "note": "白纸制作的复杂长裙、头饰与扇，纸艺服装雕塑，不能据此认定公版图片",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/b2bccf55365825.56097f50d6b4a.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:130593145",
+      "title": "BAZAAR | Long scrolling map of traditional clothing",
+      "sourceUrl": "https://www.behance.net/gallery/130593145/BAZAAR-Long-scrolling-map-of-traditional-clothing",
+      "status": "active",
+      "types": [
+        "look",
+        "onepiece",
+        "tops",
+        "skirt",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/130593145/BAZAAR-Long-scrolling-map-of-traditional-clothing",
+        "composition": "multi-look",
+        "note": "长卷插画中多组传统服饰人物及场景，整体拼版，不作为单套服装",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/396d16130593145.618362e62bf7b.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:194868919",
+      "title": "PORTRAITS OF ÁO DÀI 2024",
+      "sourceUrl": "https://www.behance.net/gallery/194868919/PORTRAITS-OF-AO-DAI-2024",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "pants"
+      ],
+      "styles": [
+        "traditional",
+        "minimal"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/194868919/PORTRAITS-OF-AO-DAI-2024",
+        "composition": "single",
+        "note": "浅色长袖高开衩奥黛与深色长裤，摄影有动态重影",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/5886cd194868919.660391c9c3ff3.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:95923797",
+      "title": "2020_04 The Korean Traditional Costume",
+      "sourceUrl": "https://www.behance.net/gallery/95923797/2020_04-The-Korean-Traditional-Costume",
+      "status": "active",
+      "types": [
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/95923797/2020_04-The-Korean-Traditional-Costume",
+        "composition": "reference-sheet",
+        "note": "朝鲜王室婚礼服饰信息图首图，主要可见国王冠与王后冠配饰，其他细节不推测",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b3ed5095923797.6465c88ddf481.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:167600781",
+      "title": "Korean traditional clothing",
+      "sourceUrl": "https://www.behance.net/gallery/167600781/Korean-traditional-clothing",
+      "status": "active",
+      "types": [
+        "tops",
+        "skirt",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/167600781/Korean-traditional-clothing",
+        "composition": "single",
+        "note": "短上衣与宽大长裙韩服人物线稿，胸前系带与垂饰",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/a39c21167600781.642bf674361f7.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:141599143",
+      "title": "Evenki. Traditional costume.",
+      "sourceUrl": "https://www.behance.net/gallery/141599143/Evenki-Traditional-costume",
+      "status": "active",
+      "types": [
+        "outerwear",
+        "pants",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/141599143/Evenki-Traditional-costume",
+        "composition": "moodboard",
+        "note": "鄂温克服饰灵感拼贴，毛边外衣、串珠纹饰、头饰与靴；族属沿用作者标题，未做民族学鉴定",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b9e8dd141599143.6256d6167e059.png"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:1285899",
+      "title": "Historical Costuming",
+      "sourceUrl": "https://www.behance.net/gallery/1285899/Historical-Costuming",
+      "status": "active",
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "traditional",
+        "retro"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/1285899/Historical-Costuming",
+        "composition": "single",
+        "note": "白色方领长袖及地裙与黄色腰带，历史风格服装实物照片，具体年代未核实",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/5b762c1285899.560b81d28fb89.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:45606809",
+      "title": "Traditional Korean Clothing 'Hanbok' Illustrations",
+      "sourceUrl": "https://www.behance.net/gallery/45606809/Traditional-Korean-Clothing-Hanbok-Illustrations",
+      "status": "active",
+      "types": [
+        "tops",
+        "skirt"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/45606809/Traditional-Korean-Clothing-Hanbok-Illustrations",
+        "composition": "reference-sheet",
+        "note": "深蓝色交领长上衣、条纹长裙的韩服信息插画；图示年代为原作者标注",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/5fe70545606809.5cf22c54e33f0.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "behance:159821491",
+      "title": "TRADITIONAL COSTUME EXHIBITION",
+      "sourceUrl": "https://www.behance.net/gallery/159821491/TRADITIONAL-COSTUME-EXHIBITION",
+      "status": "active",
+      "types": [
+        "tops",
+        "skirt",
+        "accessories"
+      ],
+      "styles": [
+        "traditional",
+        "fantasy"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "人工查看公开作品页及代表图；一个项目一条记录，不代表全项目每个分图均已复核",
+        "sourceUrl": "https://www.behance.net/gallery/159821491/TRADITIONAL-COSTUME-EXHIBITION",
+        "composition": "cropped",
+        "note": "传统服饰展览插画，乘龙人物穿短上衣与飘带、配头饰；为图形设计，不是实物考据",
+        "licenseStatus": "unconfirmed",
+        "licenseReview": "已检查公开作品页与所见代表图，未取得允许本库再分发的明确许可。保留来源索引，不托管或传图。",
+        "representativeImageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/49b096159821491.63a655d2d242f.jpg"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "未获明确转载授权，仅保留链接与人工文字分类；不托管、热链展示或传入 AI。"
+      }
+    },
+    {
+      "id": "pinterest:419edfa75edcd211659a",
+      "title": "diseños",
+      "sourceUrl": "https://www.pinterest.com/arelyarice/vestidos-inspiraci%C3%B3n/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "outerwear",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/17/29/34/17293475fd89b01f78f00b12c9887ff2.jpg",
+        "composition": "multi-look",
+        "note": "三套历史风格长裙、面纱与腰饰，具体年代未确认",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:eee1044e12a69d086977",
+      "title": "Russian traditional costumes 🇷🇺✨",
+      "sourceUrl": "https://www.pinterest.com/Zlatoslava10/a/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "tops",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/d0/86/4b/d0864bf081c40cca7b4f13bcdf2c335e.jpg",
+        "composition": "multi-look",
+        "note": "六套花卉背带长裙与白衬衫",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:0330d9ed503da1c23def",
+      "title": "Russian Folk Clothing🇷🇺",
+      "sourceUrl": "https://www.pinterest.com/polskaoctavia/slavic/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "tops",
+        "skirt",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/30/bf/cb/30bfcb57a373aa73d59fb6fd58ea8b44.jpg",
+        "composition": "multi-look",
+        "note": "六套博物馆式民俗服装拼图",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:2b3631883e92f0f446e3",
+      "title": "Traditional Clothes France, Traditional Clothes Europe, French Folk Culture, Provence Traditional Clothing, Traditional English Clothes, Traditional France, Tra",
+      "sourceUrl": "https://www.pinterest.com/sabinemistral/arl%C3%A9siennes/",
+      "status": "active",
+      "types": [
+        "tops",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/be/f6/da/bef6daae3581ef1f56459d0400898aa2.jpg",
+        "composition": "single",
+        "note": "蓝色胸衣、白蕾丝披肩领与刺绣帽，上半身照片",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:74b8c9b6a195a8268d2e",
+      "title": "poor",
+      "sourceUrl": "https://www.pinterest.com/user_tseecel/costumes/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "tops",
+        "outerwear",
+        "pants",
+        "accessories"
+      ],
+      "styles": [
+        "traditional",
+        "retro"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/43/b1/73/43b17386ce43a2f0bf89be2b30d2547b.png",
+        "composition": "multi-look",
+        "note": "四套历史风格服饰展品，长裙、围裙、马甲与长外套",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:d466f3578110849b3055",
+      "title": "COSTUMES TRADITIONNELS - La compagnie du costume",
+      "sourceUrl": "https://www.pinterest.com/sgnatush0332/%D1%8D%D1%82%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%BD%D0%B0%D1%80%D1%8F%D0%B4%D1%8B/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "outerwear",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/73/de/db/73dedb8432853347940e1cb42cff6871.jpg",
+        "composition": "single",
+        "note": "金色礼仪长裙与华丽头饰，含 CG Paris 水印",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:ec95a2148a59c5282e6d",
+      "title": "Bangladeshi Lungi, South Indian Traditional Attire, 1920 Indian Fashion, Vedic Period Fashion, Traditional South East Asian Clothing, Ancient Sari, Hindu Dresse",
+      "sourceUrl": "https://www.pinterest.com/jednjac/zim-inspo/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "skirt",
+        "tops",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/98/61/97/9861978e47f9839f8d4f35c4727d92f5.jpg",
+        "composition": "multi-look",
+        "note": "十二套南亚披裹式服装插画，作者与年代未确认",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:8fc57c16fa883e1e9262",
+      "title": "39",
+      "sourceUrl": "https://www.pinterest.com/nataliagnter/fasching/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "tops",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/39/53/1a/39531a85eaad6574d16ddca7ea8d7f15.jpg",
+        "composition": "reference-sheet",
+        "note": "红白花卉长裙与华丽头饰的参考板",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:adc9b6dee6a21ca615af",
+      "title": "Traditional Lithuanian Dress, Russian Folk Costume Women, Peasant Gown, Traditional Irish Clothing Celtic Dress, Russian Dresses, Medieval Slavic, Slavic Costum",
+      "sourceUrl": "https://www.pinterest.com/fma_metal_anime/confecci%C3%B3n-vestimenta/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "tops",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/1e/0e/34/1e0e34d942233c2528f63b6c1c1b45cd.png",
+        "composition": "single",
+        "note": "红色背带长裙、米色刺绣上衣、流苏腰带与小包",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    },
+    {
+      "id": "pinterest:7db02fa0ebc63fe7a053",
+      "title": "France Traditional Wear, Victorian Era Dress Up, Different Era Dresses, American Traditional Outfit, Historical Dress Design, Costumes Drawing, Robe 1900, Ancie",
+      "sourceUrl": "https://www.pinterest.com/europeaneeeee/my-art/",
+      "status": "active",
+      "types": [
+        "onepiece",
+        "outerwear",
+        "accessories"
+      ],
+      "styles": [
+        "traditional",
+        "retro"
+      ],
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "method": "MCP image preview, visually inspected in conversation",
+        "representativeImageUrl": "https://i.pinimg.com/originals/cd/1e/cc/cd1ecc7d05640083190a9459b61b0c46.jpg",
+        "composition": "single",
+        "note": "蓝色贴身胸衣、粉色罩裙、蕾丝围裙与宽檐帽插画",
+        "licenseReview": "已查看图片；匿名检索记录通常仅指向收藏夹，尚无法确认原始权利人及转载授权。水印、公开可见或传统题材均不作为许可。保留来源链接，不托管或传入 AI。",
+        "licenseStatus": "unconfirmed"
+      },
+      "rights": {
+        "display": "source-only",
+        "aiAllowed": false,
+        "license": "unverified",
+        "evidenceUrl": "",
+        "note": "Visual review completed; reproduction permission unconfirmed. Keep source link only; do not upload image."
+      }
+    }
+  ]
+}
