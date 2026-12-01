@@ -47,5 +47,5 @@ function categories(container,groups,onChange){
 }
 function showMode(mode){for(const key of ['portrait','outfit','cross'])$(key+'-browser').hidden=key!==mode;document.querySelectorAll('[data-gallery-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.galleryMode===mode)));}
 document.querySelectorAll('[data-gallery-mode]').forEach(b=>b.addEventListener('click',()=>showMode(b.dataset.galleryMode)));
-window.ReferenceGallery={mount,selected,profile,showMode,categories};
+window.ReferenceGallery={mount,selected,profile,showMode,categories,preview};
 })();

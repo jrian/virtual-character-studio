@@ -24,7 +24,13 @@
       "path": "data/curated-outfits/batches/2026-12-01-pinterest-review-zh.json",
       "count": 50,
       "date": "2026-12-01T08:18:57.157Z"
+    },
+    {
+      "id": "2026-12-01-met-cc0",
+      "path": "data/curated-outfits/batches/2026-12-01-met-cc0.json",
+      "count": 24,
+      "date": "2026-12-01T08:36:43.501Z"
     }
   ],
-  "total": 100
+  "total": 124
 }

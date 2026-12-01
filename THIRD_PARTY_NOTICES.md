@@ -50,3 +50,9 @@ The 1,200 source-authored thumbnails and originals are linked from that fixed pu
 Conservative generation policy: these original images are for browsing; the app uses only descriptive clothing metadata for independently written character prompts and excludes these original URLs from automatic model image inputs and Lovart handoff. The backend derives this policy from its canonical index, regardless of client-supplied flags. This is an implementation policy, not a claim that any possible downstream generated work is automatically licensed.
 
 Pinned source inputs and SHA-256: `data/male-libraries.json`; reproducible metadata-only refresh: `node scripts/sync-male-libraries.mjs`.
+
+## The Met CC0 outfit images — 2026-12-01
+
+24 web-large JPEG images from The Metropolitan Museum of Art are redistributed under CC0 1.0. Each corresponding official object API record was checked for `isPublicDomain: true`; the image URL is the returned `primaryImageSmall`. Object identifiers, creators where known, credit lines, dates, retrieval timestamps and SHA-256 hashes are retained in `data/curated-outfits/batches/2026-12-01-met-cc0.json`. Files are copied without cropping, retouching or repainting.
+
+Policy: https://www.metmuseum.org/policies/terms-and-conditions (Open Access section). License: https://creativecommons.org/publicdomain/zero/1.0/ . No museum endorsement is implied. This permission applies to the selected Open Access files, not all museum images. Images can be selected as clothing references; model generation is triggered separately by the user. The original Behance/Pinterest source-only batch remains unlicensed for redistribution and is not downloaded.
