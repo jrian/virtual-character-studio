@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "batches": [
+    {
+      "id": "2026-12-01-sources",
+      "path": "data/curated-outfits/batches/2026-12-01-sources.json",
+      "count": 100,
+      "date": "2026-12-01T03:10:02.618Z"
+    }
+  ],
+  "total": 100
+}

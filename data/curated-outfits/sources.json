@@ -1,0 +1,23 @@
+{
+  "behance": {
+    "name": "Behance",
+    "hosts": [
+      "www.behance.net",
+      "behance.net"
+    ],
+    "ingestion": "manual"
+  },
+  "pinterest": {
+    "name": "Pinterest",
+    "hosts": [
+      "www.pinterest.com",
+      "pinterest.com"
+    ],
+    "ingestion": "mcp"
+  },
+  "local": {
+    "name": "自有素材",
+    "hosts": [],
+    "ingestion": "manual"
+  }
+}
