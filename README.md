@@ -152,3 +152,5 @@ GitHub Actions 在 main 更新时运行生成逻辑测试，构建并部署 Page
 ## 可扩容的跨平台服装来源库
 
 在服装图库展开「跨平台精选服装」，按领域／类型／风格筛选，支持跨库搜索与 JSON/CSV 个人导入。首批 100 条是来源初审索引，暂无确认可托管图片，不是已审核热门图片库。许可、热度限制、批次扩容与模板见 [服装库扩容指南](docs/服装库扩容指南.md)。
+
+2026-12-02 新增 12 条私人参考（Pinterest 6、Behance 6），原图仅在本机/私人 Google Drive，`aiAllowed=false`，未标为 CC0 或可转载。GitHub 只保存来源、类型/风格标签和 Drive fileId；静态页面只显示来源索引。本机服务通过只读 OAuth 白名单读取 Drive，未配置授权时明确提示，不会把 Drive 当公开图床或任意 URL 代理。逐图证据、限制和测试见 [私人 Drive 批次审核](docs/2026-12-02-platform-licensed-review.md)。
