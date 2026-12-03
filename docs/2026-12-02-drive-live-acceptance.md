@@ -1,5 +1,7 @@
 # 2026-12-02 私人 Drive 真实读取验收
 
+> **2026-12-03 更新：** 前端已改为收藏夹图片直接加载，不再加载 `drive-private.js`；本页的 OAuth/Drive 验收保留为历史。当前实现见 [收藏夹直接参考](2026-12-03-收藏夹直接参考.md)。
+
 ## 当前状态：`needs_user_action`（授权助手已停止，尚未获得 token）
 
 本机已找到并安全安装桌面应用 OAuth client JSON，但等待用户完成 Google 同意期间助手已停止/超时；**当前没有 refresh token，因此真实 Drive API 读取、12 张真实 media 下载和真实 Drive 浏览器验收均未执行。没有把本地缓存、route、fake 或 mock 当作真实结果。**
