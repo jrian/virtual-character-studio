@@ -41,7 +41,8 @@ class _SafeRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         parsed = urllib.parse.urlparse(newurl)
         host = (parsed.hostname or '').lower()
-        exact = {'www.googleapis.com', 'oauth2.googleapis.com', 'content.googleapis.com'}
+        exact = {'www.googleapis.com', 'oauth2.googleapis.com', 'content.googleapis.com',
+                 'drive.usercontent.google.com'}
         allowed = host in exact or host.endswith('.googleusercontent.com')
         if parsed.scheme != 'https' or not allowed:
             raise DriveError('Google Drive 返回了不允许的跳转。', 502, 'drive_redirect')

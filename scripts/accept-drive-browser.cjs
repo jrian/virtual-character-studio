@@ -8,6 +8,8 @@ const {chromium} = require(process.env.PLAYWRIGHT_PATH || 'playwright');
 const BASE = process.env.DRIVE_ACCEPT_BASE || 'http://127.0.0.1:4201/';
 const OUT = path.resolve(__dirname, '..', '.local-data/drive-outfits/live-browser-acceptance.json');
 const SHOT = path.resolve(__dirname, '..', '.local-data/drive-outfits/live-browser.png');
+const SHOT12 = path.resolve(__dirname, '..', '.local-data/drive-outfits/live-browser-12.png');
+const SHOT_MODAL = path.resolve(__dirname, '..', '.local-data/drive-outfits/live-browser-modal.png');
 
 (async () => {
   const browser = await chromium.launch({
@@ -40,11 +42,20 @@ const SHOT = path.resolve(__dirname, '..', '.local-data/drive-outfits/live-brows
 
   await page.locator('#curated-query').fill('私人参考');
   await page.waitForFunction(() => document.querySelectorAll('#curated-grid .personal-image img').length === 12, {timeout: 30000});
+  for (const image of await page.locator('#curated-grid .personal-image img').all()) {
+    await image.scrollIntoViewIfNeeded();
+  }
   await page.waitForFunction(() => {
-    const image = document.querySelector('#curated-grid .personal-image img');
-    return image && image.complete && image.naturalWidth > 0;
-  }, {timeout: 30000});
+    const images = [...document.querySelectorAll('#curated-grid .personal-image img')];
+    return images.length === 12 && images.every(image => image.complete && image.naturalWidth > 0);
+  }, {timeout: 60000});
   assert.equal(await page.locator('#curated-grid .personal-image').count(), 12);
+  const imageResults = await page.locator('#curated-grid .personal-image img').evaluateAll(images => images.map(image => ({
+    src: image.getAttribute('src'),
+    naturalWidth: image.naturalWidth,
+    naturalHeight: image.naturalHeight,
+  })));
+  await page.screenshot({path: SHOT12, fullPage: true});
 
   // Type + style intersection: onepiece + traditional = 3 private records.
   await page.locator('#curated-types').selectOption('onepiece');
@@ -54,8 +65,9 @@ const SHOT = path.resolve(__dirname, '..', '.local-data/drive-outfits/live-brows
   await page.locator('#curated-types').selectOption('');
   await page.locator('#curated-styles').selectOption('');
 
-  // Pinterest collector label, modal open and Escape close.
-  await page.locator('#curated-query').fill('Pinterest');
+  // Pinterest collector label, modal open and Escape close. Combine with the
+  // private tag so public Pinterest records cannot inflate the count.
+  await page.locator('#curated-query').fill('私人参考 Pinterest');
   await page.waitForFunction(() => document.querySelectorAll('#curated-grid .personal-image').length === 6, {timeout: 15000});
   await page.locator('#curated-grid .personal-image').first().getByRole('button', {name: '放大查看'}).click();
   await page.locator('.image-dialog').waitFor({state: 'visible'});
@@ -66,6 +78,7 @@ const SHOT = path.resolve(__dirname, '..', '.local-data/drive-outfits/live-brows
   const modalText = await page.locator('.image-dialog').innerText();
   assert.ok(modalText.includes('收藏者/来源账号'), 'collector label must be visible');
   assert.ok(modalText.includes('原图不传 AI'), 'AI restriction must be visible');
+  await page.screenshot({path: SHOT_MODAL});
   await page.keyboard.press('Escape');
   assert.equal(await page.locator('.image-dialog').isVisible(), false);
 
@@ -78,11 +91,13 @@ const SHOT = path.resolve(__dirname, '..', '.local-data/drive-outfits/live-brows
     const toast = document.querySelector('#toast');
     return toast && /已加入服装参考标签/.test(toast.textContent || '');
   }, {timeout: 15000});
+  await page.locator('#visual-dialog [data-dialog-close]').click();
+  await page.waitForFunction(() => !document.querySelector('#visual-dialog')?.open);
   await page.locator('#visual-start').click();
   await page.locator('[data-gallery-mode=outfit]').click();
   const details = page.locator('#outfit-browser details.curated-browser');
   if (!await details.evaluate(element => element.open)) await details.locator('summary').click();
-  await page.locator('#curated-query').fill('Pinterest');
+  await page.locator('#curated-query').fill('私人参考 Pinterest');
   await page.waitForFunction(() => document.querySelectorAll('#curated-grid .personal-image').length === 6, {timeout: 15000});
   assert.ok((await page.locator('#curated-grid').innerText()).includes('已选参考'), 'selection must persist');
 
@@ -105,6 +120,8 @@ const SHOT = path.resolve(__dirname, '..', '.local-data/drive-outfits/live-brows
     checks: ['12 real Drive images loaded', 'onepiece+traditional=3', 'collector label', 'modal open/Escape',
              'tag-only selection retained', 'cross-library 12', 'no page errors'],
     privateApiStatuses: privateResponses,
+    images: imageResults,
+    screenshots: [SHOT12, SHOT_MODAL, SHOT],
     errors,
   };
   fs.writeFileSync(OUT, JSON.stringify(report, null, 2) + '\n');

@@ -162,6 +162,10 @@ class DrivePrivateTests(unittest.TestCase):
         same = handler.redirect_request(req, None, 302, 'Found', headers,
                                         'https://www.googleapis.com/drive/v3/files/other')
         self.assertEqual(same.get_header('Authorization'), 'Bearer private-token')
+        media = handler.redirect_request(req, None, 302, 'Found', headers,
+                                         'https://drive.usercontent.google.com/download?id=abc&export=download')
+        self.assertIsNotNone(media)
+        self.assertIsNone(media.get_header('Authorization'))
         for url in ('http://www.googleapis.com/x', 'https://evil.googleapis.com/x', 'https://evil.example/x'):
             with self.assertRaises(DriveError) as error:
                 handler.redirect_request(req, None, 302, 'Found', headers, url)

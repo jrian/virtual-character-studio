@@ -9,6 +9,13 @@
 - Drive 权限：保持私有；不修改分享设置，不生成公开链接。
 - 许可结论：12 张均未确认公开转载许可；`rights.license=unverified`，`rights.display=private-local`。平台公开可访问、可下载、可分享链接均不等于转载授权。
 
+## 公开转载许可核验结果（原任务核心）
+
+- 去重后的 100 条 Pinterest / Behance 来源记录（Pinterest 50、Behance 50）中：99 条 `license=unverified`，1 条 `All Rights Reserved`，`rights.display=redistributable` 为 **0 条**；全部没有托管图片。
+- 12 张私人参考逐图复查同样未取得公开转载许可，统一为 `private-local` / `license=unverified` / `aiAllowed=false`。
+- 因此没有向 `assets/curated-outfits/2026-12-02-platform-licensed/` 下载或新增任何“授权原图”，没有新增 CC0 / CC BY / CC BY-SA 批次，也没有用链接或“公开可下载”凑数量。
+- 平台页面、公开可访问、可下载、平台服务条款、图片水印或“其他站点许可”均未被当作原图再分发授权；署名与许可必须逐图对应到原作者/权利人。原始 100 条来源索引仍按原样保留。
+
 ## 逐图证据
 
 Pinterest 的 `author` 是收藏夹/看板维护账号，不是原拍摄者；`authorType=collector`。Behance 的 `author` 是公开作品页署名，`authorType=behance-creator`。两者都不代表已取得转载或 AI 使用许可。
@@ -78,7 +85,7 @@ Pinterest 的 `author` 是收藏夹/看板维护账号，不是原拍摄者；`a
 执行环境：macOS，Node v24.14.1，Python 3.9.6，Chrome，Playwright 1.65.2（临时安装在 `/tmp/pw`，不写入仓库）。
 
 1. `npm test`：**31 passed, 0 failed**。新增测试覆盖 12 条记录、6/6 平台、唯一非空 fileId、`private-local`/`aiAllowed=false`、类型/风格过滤、本地图片哈希、无托管图片路径。
-2. `npm run test:server`：**21 passed**。新增测试覆盖授权列表、fileId/文件名匹配、哈希不一致拒绝、同名歧义拒绝、路径穿越拒绝、未配置提示、不会调用 permissions、重定向主机白名单、跨主机移除 Authorization、读取上限、本机 HTTP 路由。
+2. `npm run test:server`：**29 passed**。覆盖授权列表、fileId/文件名匹配、哈希不一致拒绝、同名歧义拒绝、路径穿越拒绝、未配置提示、不会调用 permissions、重定向主机白名单、跨主机移除 Authorization、读取上限、本机 HTTP 路由，以及授权助手状态文件/回调流转。
 3. `npm run build`：通过。`dist/` 含 `data/curated-outfits/drive-private.json` 元数据，不含 `.local-data` 或 12 张私人图片；现有 Met CC0 图片仍在 `dist/assets/curated-outfits/2026-12-01-met-cc0/`。
 4. `node scripts/verify-drive-private.cjs`：**PASS**；12 条记录、12 个唯一 fileId、12 个本地文件字节数/SHA-256 与上传结果一致。
 5. 本机服务未配置 OAuth 的实际 HTTP 检查（隔离端口 4198、临时 data-dir）：`GET /api/private-outfits` 返回 `configured=false`、`authorized=false`、`count=12`、`available=0`；`/media/<id>` 返回 503 和明确提示，没有假装读取成功，也没有泄露凭据。
@@ -86,10 +93,36 @@ Pinterest 的 `author` 是收藏夹/看板维护账号，不是原拍摄者；`a
    - 静态回退：12 条私人来源索引可见，图片 0 张，明确提示需本机服务；页面没有请求 `i.pinimg.com`、Behance CDN 或 Drive。
    - 用本机缓存夹具模拟本机 API：12 张图片加载成功；Pinterest 条目显示“收藏者/来源账号 …（原作者未确认）”；放大弹窗保留，按钮为“使用服装标签（原图不传 AI）”；类型 `onepiece` + 风格 `traditional` 得到 3 条；跨库搜索“私人参考”得到 12 张；无 page error。
    - 该浏览器测试是**缓存夹具**，不是真实 Drive OAuth 联网测试。
+7. 2026-12-03 公共 Met 图片真实浏览器验收（端口 4210、临时 `--data-dir`、全新 context、无 route/mock，不接触 `localhost:4173`）：24 张 CC0 图片全部 `naturalWidth > 0`；24 个“查看原作品”链接指向 metmuseum.org；`armor + traditional = 6`；`CC0 和服 = 6`；放大弹窗显示署名和 CC0 链接；选择“CC0 金龙纹”后关闭并重开显示“已选参考”；跨库搜索 `CC0 和服 = 6 张`；page error **0**；对 Pinterest/Behance/Drive 的外站请求 **0**。证据（Git 忽略）：`.local-data/met-browser-acceptance.json`、`met-browser.png`、`met-browser-modal.png`。
+
+## Git 提交与 diff
+
+基线 `cc8d28c`（Add 24 verified Met CC0 outfit images and visual selection）。本轮相关本地提交：
+
+- `faf551c` Add private Drive outfit references and local read adapter
+- `d84fc0e` Add local Drive OAuth helper and live acceptance checks
+- `89fbe02` Document delegated Drive authorization and live acceptance scope
+- 本次收尾提交见最终回复 / `git log -1 --oneline`；未 push、merge 或部署。
+
+待提交范围（`git diff --stat`）：
+
+```text
+ docs/2026-12-02-drive-live-acceptance.md    | 190 +++++++++++++++++-----------
+ docs/2026-12-02-platform-licensed-review.md |  43 ++++++-
+ drive_private.py                            |   3 +-
+ scripts/accept-drive-browser.cjs            |  29 ++++-
+ scripts/drive_oauth_helper.py               | 154 ++++++++++++++++++++--
+ tests/test_drive_oauth.py                   |  80 ++++++++++++
+ tests/test_drive_private.py                 |   4 +
+ 7 files changed, 409 insertions(+), 94 deletions(-)
+```
+
+没有修改原工作区 `/Users/doudou/Documents/ChatGPT/虚拟人自动生成机`；没有读取 cookies、connector token 或浏览器凭据。
 
 ## 未完成 / 剩余阻塞
 
-- **真实 Drive 冷缓存联网鉴权尚未测试**：没有向本会话提供 OAuth 凭据，不能声称后端已完成真实 Drive 读取。需要用户在本机配置只读凭据后，启动本机服务，验证 `/api/private-outfits` 的 12 张实际下载。
-- 12 张图片均未取得公开转载许可；本批次只能作为私人参考。不要把这些图上传 GitHub、公开分享 Drive 或作为 AI 输入。
-- Pinterest 原拍摄者/权利人未确认；如后续要公开使用，必须逐图另行追溯并取得授权，不能沿用本报告。
-- GitHub push、merge、deploy 由 Codex 审核后执行；本会话已完成本地提交，未 push、未 merge、未 deploy。
+- **真实 Drive 冷缓存联网鉴权尚未测试**：OAuth 授权助手在等待用户同意期间已停止/超时，`.env.local` 不存在，当前没有 refresh token；`/api/private-outfits` 只能返回 `configured=false`，12 张 media 均为 503。需要用户重新运行助手并亲自完成只读授权后，才能验证真实下载。步骤见 [Drive 真实读取验收](2026-12-02-drive-live-acceptance.md)。
+- **公开转载许可仍未取得**：100 条 Pinterest/Behance 来源记录中 0 条 `redistributable`；若后续要公开使用其中任何一张，必须逐图另行追溯并取得明确许可，不能沿用本报告的“已看图”结论。
+- 12 张私人参考图片均未取得公开转载许可；本批次只能作为私人参考。不要把这些图上传 GitHub、公开分享 Drive 或作为 AI 输入。
+- Pinterest 原拍摄者/权利人未确认；`author` 只是看板/收藏账号，不等于版权人。
+- GitHub push、merge、deploy 由 Codex 审核后执行；本会话仅做本地提交，未 push、未 merge、未 deploy。
