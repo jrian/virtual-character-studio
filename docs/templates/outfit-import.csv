@@ -1,0 +1,2 @@
+id,title,author,platform,sourceUrl,sourceKey,batchId,status,domains,types,styles,tags,rights,review,popularity
+"example:outfit-001","示例服装（请替换，不计入正式库）","作者姓名","behance","https://www.behance.net/gallery/123/example","behance:123","example-batch","active","daily","look","unknown","","{""display"":""source-only"",""aiAllowed"":false,""license"":""unverified"",""evidenceUrl"":""""}","{""status"":""pending"",""date"":""2026-12-01"",""note"":""待审核""}","{""views"":null,""appreciations"":null,""observedAt"":""2026-12-01"",""basis"":""未核实""}"

@@ -1,0 +1,1781 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "met:100019",
+      "title": "奶油色蕾丝褶饰连衣裙",
+      "originalTitle": "Dress",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/100019",
+      "sourceKey": "met:100019",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "retro"
+      ],
+      "tags": [
+        "奶油色长袖短裙，层叠褶饰、蕾丝嵌条与两侧蝴蝶结",
+        "1870s",
+        "American",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-100019.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100019",
+        "attribution": "Dress · 1870s · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.X.51.24.4a, b · Gift of Colonel L. E. de Forest, 1951 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "奶油色长袖短裙，层叠褶饰、蕾丝嵌条与两侧蝴蝶结",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/ci/web-large/CIX51.24.4a_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 100019,
+        "accessionNumber": "C.I.X.51.24.4a, b",
+        "objectDate": "1870s",
+        "culture": "American",
+        "medium": "cotton",
+        "creditLine": "Gift of Colonel L. E. de Forest, 1951",
+        "classification": "",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100019",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/CIX51.24.4a_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.455Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "7c1584fe5106464d565086d41f1ecad8e999bec6af8a94e1ee1a61c0575ca2fb"
+    },
+    {
+      "id": "met:100020",
+      "title": "金色珠饰流苏长裙",
+      "originalTitle": "Dress",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/100020",
+      "sourceKey": "met:100020",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "retro"
+      ],
+      "tags": [
+        "金色长袖及地裙，领口蝴蝶结，前襟珠状装饰与流苏",
+        "1879–80",
+        "French",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-100020.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100020",
+        "attribution": "Dress · 1879–80 · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.X.51.24.5a, b · Gift of Colonel L. E. de Forest, 1951 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "金色长袖及地裙，领口蝴蝶结，前襟珠状装饰与流苏",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/ci/web-large/C.I.X.51.24.5ab_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 100020,
+        "accessionNumber": "C.I.X.51.24.5a, b",
+        "objectDate": "1879–80",
+        "culture": "French",
+        "medium": "silk",
+        "creditLine": "Gift of Colonel L. E. de Forest, 1951",
+        "classification": "",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100020",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/C.I.X.51.24.5ab_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.457Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "2178a853371f5b5417ef0bad32b6f2613f4b8f630bcbb57eceeefaf09886eb54"
+    },
+    {
+      "id": "met:100021",
+      "title": "浅色喇叭袖层叠长裙",
+      "originalTitle": "Dress",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/100021",
+      "sourceKey": "met:100021",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "retro"
+      ],
+      "tags": [
+        "浅黄色宽裙摆长裙，喇叭袖与层叠裙摆，领口金色装饰",
+        "1860s",
+        "American",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-100021.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100021",
+        "attribution": "Dress · 1860s · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.X.51.24.6a, b · Gift of Colonel L. E. de Forest, 1951 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "浅黄色宽裙摆长裙，喇叭袖与层叠裙摆，领口金色装饰",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/ci/web-large/C.I.X.51.24.6ab_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 100021,
+        "accessionNumber": "C.I.X.51.24.6a, b",
+        "objectDate": "1860s",
+        "culture": "American",
+        "medium": "cotton",
+        "creditLine": "Gift of Colonel L. E. de Forest, 1951",
+        "classification": "",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100021",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/C.I.X.51.24.6ab_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.458Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "5bd2c712f903e66b52d8d3368204f2213a2a908944d3a1ef90584b69c018d7ff"
+    },
+    {
+      "id": "met:100025",
+      "title": "方领开襟罩裙长裙",
+      "originalTitle": "Dress",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/100025",
+      "sourceKey": "met:100025",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "retro"
+      ],
+      "tags": [
+        "象牙白方领长裙，上层开襟罩裙、纵向褶饰与蕾丝边",
+        "late 1860s",
+        "French",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-100025.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100025",
+        "attribution": "Dress · late 1860s · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.X.51.24.10a, b · Gift of Colonel L. E. de Forest, 1951 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "象牙白方领长裙，上层开襟罩裙、纵向褶饰与蕾丝边",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/ci/web-large/C.I.X.51.24.10ab_F2.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 100025,
+        "accessionNumber": "C.I.X.51.24.10a, b",
+        "objectDate": "late 1860s",
+        "culture": "French",
+        "medium": "cotton",
+        "creditLine": "Gift of Colonel L. E. de Forest, 1951",
+        "classification": "",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100025",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/C.I.X.51.24.10ab_F2.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.458Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "292cb2a4fe8674689f80011d846ddb4034cd9ce8ddab0c937d7c738d94c9be12"
+    },
+    {
+      "id": "met:100028",
+      "title": "绿底花卉高腰裙",
+      "originalTitle": "Dress",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/100028",
+      "sourceKey": "met:100028",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "retro"
+      ],
+      "tags": [
+        "绿色花卉纵纹短泡泡袖高腰长裙，平铺展示",
+        "early 19th century",
+        "American",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-100028.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100028",
+        "attribution": "Dress · early 19th century · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.X.52.1.2 · Gift of Frances H. Jones, 1952 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "flatlay",
+        "note": "绿色花卉纵纹短泡泡袖高腰长裙，平铺展示",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/ci/web-large/CIX52.1.2_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 100028,
+        "accessionNumber": "C.I.X.52.1.2",
+        "objectDate": "early 19th century",
+        "culture": "American",
+        "medium": "cotton",
+        "creditLine": "Gift of Frances H. Jones, 1952",
+        "classification": "",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100028",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/CIX52.1.2_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.458Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "91ee628e0472b7ec6c8fa6c4730482689fd507681335cc9b8edc02702666304e"
+    },
+    {
+      "id": "met:100033",
+      "title": "象牙白简约高腰长裙",
+      "originalTitle": "Dress",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/100033",
+      "sourceKey": "met:100033",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "retro",
+        "minimal"
+      ],
+      "tags": [
+        "象牙白方领高腰长袖裙，直线型宽松裙身与细窄领缘",
+        "1804–14",
+        "American",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-100033.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100033",
+        "attribution": "Dress · 1804–14 · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.X.52.6 · Gift of Mary Evelyn Scott, 1952 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "象牙白方领高腰长袖裙，直线型宽松裙身与细窄领缘",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/ci/web-large/C.I.X.52.6_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 100033,
+        "accessionNumber": "C.I.X.52.6",
+        "objectDate": "1804–14",
+        "culture": "American",
+        "medium": "cotton",
+        "creditLine": "Gift of Mary Evelyn Scott, 1952",
+        "classification": "",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100033",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/C.I.X.52.6_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.458Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "cb0dce21cd7cbc925033485d6a509a7085044b8c86bbcef5526d55fa23f12dff"
+    },
+    {
+      "id": "met:100037",
+      "title": "金色条纹束腰长裙",
+      "originalTitle": "Dress",
+      "author": "Mrs. C. Petterson",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/100037",
+      "sourceKey": "met:100037",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "onepiece"
+      ],
+      "styles": [
+        "retro"
+      ],
+      "tags": [
+        "金色条纹长袖裙，收腰、褶皱裙身、深色领饰与腰间蝴蝶结",
+        "ca. 1886",
+        "American",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-100037.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100037",
+        "attribution": "Dress · ca. 1886 · Mrs. C. Petterson · The Metropolitan Museum of Art · C.I.X.52.12.2a, b · Gift of Mr. Alan Graham, 1952 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "金色条纹长袖裙，收腰、褶皱裙身、深色领饰与腰间蝴蝶结",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/ci/web-large/C.I.X.52.12.2ab_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 100037,
+        "accessionNumber": "C.I.X.52.12.2a, b",
+        "objectDate": "ca. 1886",
+        "culture": "American",
+        "medium": "silk, metallic thread, beads",
+        "creditLine": "Gift of Mr. Alan Graham, 1952",
+        "classification": "",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/100037",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/C.I.X.52.12.2ab_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.458Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "e5f4e880befa946a5c1c2a256cf50ce286110eb5ed156cde240f3c742ee887fd"
+    },
+    {
+      "id": "met:101142",
+      "title": "绿红拼色短裤套装",
+      "originalTitle": "Suit",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/101142",
+      "sourceKey": "met:101142",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "suit",
+        "tops",
+        "pants",
+        "outerwear"
+      ],
+      "styles": [
+        "retro"
+      ],
+      "tags": [
+        "灰绿短夹克、酒红马甲与及膝短裤平铺搭配，前胸横条嵌片",
+        "ca. 1897",
+        "American",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-101142.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/101142",
+        "attribution": "Suit · ca. 1897 · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.X.60.5a–c · Gift of Herman H. Lowenstein, 1960 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "flatlay",
+        "note": "灰绿短夹克、酒红马甲与及膝短裤平铺搭配，前胸横条嵌片",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/ci/web-large/CIX60.5a–c_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 101142,
+        "accessionNumber": "C.I.X.60.5a–c",
+        "objectDate": "ca. 1897",
+        "culture": "American",
+        "medium": "wool, cotton, silk",
+        "creditLine": "Gift of Herman H. Lowenstein, 1960",
+        "classification": "",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/101142",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/CIX60.5a–c_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.459Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "5960077011eaf184b0140e51ffdddcf8884a374e101ff2d653a18aa1f4ee6a04"
+    },
+    {
+      "id": "met:125953",
+      "title": "紫红花卉山水纹和服",
+      "originalTitle": "Kimono",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/125953",
+      "sourceKey": "met:125953",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "outerwear"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "tags": [
+        "紫红底交领长和服，宽袖、花卉山水纹与红色衬边",
+        "19th century",
+        "Japan",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "gender": "female",
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-125953.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/125953",
+        "attribution": "Kimono · 19th century · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.53.22.10 · Gift of Estate of Mrs. Thomas Lamont, 1953 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "紫红底交领长和服，宽袖、花卉山水纹与红色衬边",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/as/web-large/CI53.22.10_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 125953,
+        "accessionNumber": "C.I.53.22.10",
+        "objectDate": "19th century",
+        "culture": "Japan",
+        "medium": "silk",
+        "creditLine": "Gift of Estate of Mrs. Thomas Lamont, 1953",
+        "classification": "Main dress-Womenswear",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/125953",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/CI53.22.10_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.459Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "491d57741abea5e2a862ff84d44159dfc8b05543cbdee188d3d3f9a610392bd1"
+    },
+    {
+      "id": "met:125954",
+      "title": "金棕花纹红衬和服",
+      "originalTitle": "Kimono",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/125954",
+      "sourceKey": "met:125954",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "outerwear"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "tags": [
+        "金棕色宽袖和服，满幅花纹与红色内衬边",
+        "19th century",
+        "Japanese",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-125954.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/125954",
+        "attribution": "Kimono · 19th century · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · 1978.157.1 · Gift of Mrs. Holywell Bunker, 1978 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "金棕色宽袖和服，满幅花纹与红色内衬边",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/as/web-large/1978.157.1_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 125954,
+        "accessionNumber": "1978.157.1",
+        "objectDate": "19th century",
+        "culture": "Japanese",
+        "medium": "Silk",
+        "creditLine": "Gift of Mrs. Holywell Bunker, 1978",
+        "classification": "Costumes",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/125954",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/1978.157.1_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.459Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "9ead04b64c43b816d76621858539da48fdd2b5ae1054162ccd193f860fb6eb60"
+    },
+    {
+      "id": "met:125956",
+      "title": "象牙白暗纹和服",
+      "originalTitle": "Kimono",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/125956",
+      "sourceKey": "met:125956",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "outerwear"
+      ],
+      "styles": [
+        "traditional",
+        "minimal"
+      ],
+      "tags": [
+        "象牙白宽袖交领和服，低对比暗纹，长直衣身",
+        "20th century",
+        "Japan",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-125956.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/125956",
+        "attribution": "Kimono · 20th century · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.61.15.3 · Gift of Mr. Alan L. Wolfe, 1961 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "象牙白宽袖交领和服，低对比暗纹，长直衣身",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/as/web-large/CI61.15.3_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 125956,
+        "accessionNumber": "C.I.61.15.3",
+        "objectDate": "20th century",
+        "culture": "Japan",
+        "medium": "Silk",
+        "creditLine": "Gift of Mr. Alan L. Wolfe, 1961",
+        "classification": "Main dress",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/125956",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/CI61.15.3_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.459Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "a55e91343f6fe2439d80e29a30fc129ffbcde4ab8a2e1780b2be6b89166f6cfe"
+    },
+    {
+      "id": "met:125958",
+      "title": "白底几何孔雀纹和服",
+      "originalTitle": "Kimono",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/125958",
+      "sourceKey": "met:125958",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "outerwear"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "tags": [
+        "白底金黑几何纹交领和服，宽袖，绿色植物与蓝绿鸟纹",
+        "1800–1941",
+        "Japan",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "gender": "female",
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-125958.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/125958",
+        "attribution": "Kimono · 1800–1941 · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.41.110.68 · Gift of Mrs. Van S. Merle-Smith, 1941 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "白底金黑几何纹交领和服，宽袖，绿色植物与蓝绿鸟纹",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/as/web-large/CI41.110.68_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 125958,
+        "accessionNumber": "C.I.41.110.68",
+        "objectDate": "1800–1941",
+        "culture": "Japan",
+        "medium": "Silk",
+        "creditLine": "Gift of Mrs. Van S. Merle-Smith, 1941",
+        "classification": "Main dress-Womenswear",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/125958",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/CI41.110.68_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.460Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "1ad51eab66dd53882b5f24354389da1f2b8a17fc0da73ba499a5ad0c4b369842"
+    },
+    {
+      "id": "met:125959",
+      "title": "灰底风景红衬和服",
+      "originalTitle": "Kimono",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/125959",
+      "sourceKey": "met:125959",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "outerwear"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "tags": [
+        "灰色交领和服，红色衬边，下摆山水与植物图案",
+        "1800–1941",
+        "Japan",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "gender": "female",
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-125959.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/125959",
+        "attribution": "Kimono · 1800–1941 · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.41.110.69 · Gift of Mrs. Van S. Merle-Smith, 1941 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "灰色交领和服，红色衬边，下摆山水与植物图案",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/as/web-large/CI41.110.69_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 125959,
+        "accessionNumber": "C.I.41.110.69",
+        "objectDate": "1800–1941",
+        "culture": "Japan",
+        "medium": "Silk",
+        "creditLine": "Gift of Mrs. Van S. Merle-Smith, 1941",
+        "classification": "Main dress-Womenswear",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/125959",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/CI41.110.69_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.460Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "9e447ee11f708f9d99e9ac839af892fb844df3c8e43f657918bc87aabe30d4d6"
+    },
+    {
+      "id": "met:126003",
+      "title": "蓝金花卉满纹和服",
+      "originalTitle": "Kimono",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/126003",
+      "sourceKey": "met:126003",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "outerwear"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "tags": [
+        "深蓝底金黄色花卉满纹和服，宽袖、宽松直衣身",
+        "20th century",
+        "Japan",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-126003.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/126003",
+        "attribution": "Kimono · 20th century · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.57.57.11 · Gift of Miss Margaret Merriman Tuttle, in memory of her mother, Mrs. Howard Mansfield, 1957 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "深蓝底金黄色花卉满纹和服，宽袖、宽松直衣身",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/as/web-large/CI57.57.11_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 126003,
+        "accessionNumber": "C.I.57.57.11",
+        "objectDate": "20th century",
+        "culture": "Japan",
+        "medium": "[no medium available]",
+        "creditLine": "Gift of Miss Margaret Merriman Tuttle, in memory of her mother, Mrs. Howard Mansfield, 1957",
+        "classification": "Main dress",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/126003",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/CI57.57.11_F.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.460Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "038c2818654cdde162dfc41e36adda776e59cc39d0ea99b17e952b0b6dee7634"
+    },
+    {
+      "id": "met:22253",
+      "title": "银色封闭式头盔细节",
+      "originalTitle": "Armor",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/22253",
+      "sourceKey": "met:22253",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage",
+        "game"
+      ],
+      "types": [
+        "armor",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "tags": [
+        "侧面银色金属封闭头盔，尖突面甲与通气孔；原条目名为 Armor，本图仅展示头盔",
+        "ca. 1560 and later; greaves and sabatons, ca. 1570–80",
+        "German, Landshut; greaves and sabatons, German, Augsburg (?)",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "gender": "male",
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-22253.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/22253",
+        "attribution": "Armor · ca. 1560 and later; greaves and sabatons, ca. 1570–80 · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · 14.25.690 · Gift of William H. Riggs, 1913 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "cropped",
+        "note": "侧面银色金属封闭头盔，尖突面甲与通气孔；原条目名为 Armor，本图仅展示头盔",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/aa/web-large/14.25.690_101167_May2015.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 22253,
+        "accessionNumber": "14.25.690",
+        "objectDate": "ca. 1560 and later; greaves and sabatons, ca. 1570–80",
+        "culture": "German, Landshut; greaves and sabatons, German, Augsburg (?)",
+        "medium": "Steel, leather",
+        "creditLine": "Gift of William H. Riggs, 1913",
+        "classification": "Armor for Man",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/22253",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/14.25.690_101167_May2015.jpg",
+        "metadataDate": "2025-12-20T04:50:39.43Z",
+        "retrievedAt": "2026-12-01T08:36:43.460Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "7cee30fca03681004d5aa87834a84fcc1d5ec8069d0dca6ee5d45ae3bec6232e"
+    },
+    {
+      "id": "met:22270",
+      "title": "黑银雕纹半身板甲",
+      "originalTitle": "Armor",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/22270",
+      "sourceKey": "met:22270",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage",
+        "game"
+      ],
+      "types": [
+        "armor",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "tags": [
+        "黑底银色雕纹胸甲、肩甲与高冠头盔，半身展示",
+        "ca. 1560–65",
+        "Northern German, possibly Brunswick-Wolfenbüttel",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-22270.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/22270",
+        "attribution": "Armor · ca. 1560–65 · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · 14.25.711a–d · Gift of William H. Riggs, 1913 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "cropped",
+        "note": "黑底银色雕纹胸甲、肩甲与高冠头盔，半身展示",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/aa/web-large/DP-36242-003.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 22270,
+        "accessionNumber": "14.25.711a–d",
+        "objectDate": "ca. 1560–65",
+        "culture": "Northern German, possibly Brunswick-Wolfenbüttel",
+        "medium": "Steel, leather",
+        "creditLine": "Gift of William H. Riggs, 1913",
+        "classification": "Armor for Man-1/2 Armor",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/22270",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP-36242-003.jpg",
+        "metadataDate": "2026-06-11T15:45:16.593Z",
+        "retrievedAt": "2026-12-01T08:36:43.460Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "ac45579bd33ab1fe6d08ae16c59439b6d4d79f3251cc31b41749f9c4cf32f884"
+    },
+    {
+      "id": "met:22274",
+      "title": "银色完整板甲",
+      "originalTitle": "Armor",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/22274",
+      "sourceKey": "met:22274",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage",
+        "game"
+      ],
+      "types": [
+        "armor"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "tags": [
+        "银色全身板甲，封闭面甲、分片肩甲和腿甲；黑白照片",
+        "ca. 1530–60 and later",
+        "German, Augsburg",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "gender": "male",
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-22274.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/22274",
+        "attribution": "Armor · ca. 1530–60 and later · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · 14.25.715a–q · Gift of William H. Riggs, 1913 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "银色全身板甲，封闭面甲、分片肩甲和腿甲；黑白照片",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/aa/web-large/25158.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 22274,
+        "accessionNumber": "14.25.715a–q",
+        "objectDate": "ca. 1530–60 and later",
+        "culture": "German, Augsburg",
+        "medium": "Steel, gold, velvet",
+        "creditLine": "Gift of William H. Riggs, 1913",
+        "classification": "Armor for Man",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/22274",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/25158.jpg",
+        "metadataDate": "2025-03-06T04:54:30Z",
+        "retrievedAt": "2026-12-01T08:36:43.460Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "9590a75e3ebfb911eff7f98a64867411d16a7b0f8660358c63aa1651f490905d"
+    },
+    {
+      "id": "met:22276",
+      "title": "银色雕纹腰裙板甲",
+      "originalTitle": "Armor",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/22276",
+      "sourceKey": "met:22276",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage",
+        "game"
+      ],
+      "types": [
+        "armor"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "tags": [
+        "银色全身雕纹板甲，腰部展开护片、铆钉与分片护腿；黑白照片",
+        "ca. 1575; breastplate, later; lancerest and gilt decoration, probably 18th–19th century",
+        "Italian, probably Milan",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "gender": "male",
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-22276.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/22276",
+        "attribution": "Armor · ca. 1575; breastplate, later; lancerest and gilt decoration, probably 18th–19th century · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · 14.25.717a–r · Gift of William H. Riggs, 1913 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "银色全身雕纹板甲，腰部展开护片、铆钉与分片护腿；黑白照片",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/aa/web-large/25233.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 22276,
+        "accessionNumber": "14.25.717a–r",
+        "objectDate": "ca. 1575; breastplate, later; lancerest and gilt decoration, probably 18th–19th century",
+        "culture": "Italian, probably Milan",
+        "medium": "Steel, gold, leather, copper alloy, textile",
+        "creditLine": "Gift of William H. Riggs, 1913",
+        "classification": "Armor for Man",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/22276",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/25233.jpg",
+        "metadataDate": "2025-12-20T04:50:39.43Z",
+        "retrievedAt": "2026-12-01T08:36:43.460Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "654e6e0a0732a594e0fe385449aa21cf967411b08efa938e23b13f7afe7a6549"
+    },
+    {
+      "id": "met:22624",
+      "title": "深蓝金龙纹铠甲",
+      "originalTitle": "Armor",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/22624",
+      "sourceKey": "met:22624",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage",
+        "game"
+      ],
+      "types": [
+        "armor",
+        "shoes",
+        "accessories"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "tags": [
+        "深蓝金色龙纹护身甲、分片下摆、头盔与黑色靴，照片中另有佩刀",
+        "18th century",
+        "Chinese",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "gender": "male",
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-22624.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/22624",
+        "attribution": "Armor · 18th century · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · 16.118.29a–m · Gift of Lai-Yuan and Co., 1916 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "深蓝金色龙纹护身甲、分片下摆、头盔与黑色靴，照片中另有佩刀",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/aa/web-large/DP277203.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 22624,
+        "accessionNumber": "16.118.29a–m",
+        "objectDate": "18th century",
+        "culture": "Chinese",
+        "medium": "Steel, copper, gold, silk, metallic thread",
+        "creditLine": "Gift of Lai-Yuan and Co., 1916",
+        "classification": "Armor for Man",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/22624",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP277203.jpg",
+        "metadataDate": "2026-03-26T04:54:24.577Z",
+        "retrievedAt": "2026-12-01T08:36:43.460Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "b1daf81a66e6f9ddb4195050b7a9d66b80ef4b5e47bb9c35b25e79b815c32ea0"
+    },
+    {
+      "id": "met:23205",
+      "title": "红色织物与锁甲板甲",
+      "originalTitle": "Armor",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/23205",
+      "sourceKey": "met:23205",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage",
+        "game"
+      ],
+      "types": [
+        "armor"
+      ],
+      "styles": [
+        "traditional"
+      ],
+      "tags": [
+        "红色织物胸腹护面与锁子甲、银色四肢板甲及封闭头盔",
+        "ca. 1400–1450 and later",
+        "Italian",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "gender": "male",
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-23205.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/23205",
+        "attribution": "Armor · ca. 1400–1450 and later · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · 29.154.3 · Bashford Dean Memorial Collection, Gift of Helen Fahnestock Hubbard, in memory of her father, Harris C. Fahnestock, 1929 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "红色织物胸腹护面与锁子甲、银色四肢板甲及封闭头盔",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/aa/web-large/DP-46028-001.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 23205,
+        "accessionNumber": "29.154.3",
+        "objectDate": "ca. 1400–1450 and later",
+        "culture": "Italian",
+        "medium": "Steel, copper alloy, textile, leather",
+        "creditLine": "Bashford Dean Memorial Collection, Gift of Helen Fahnestock Hubbard, in memory of her father, Harris C. Fahnestock, 1929",
+        "classification": "Armor for Man",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/23205",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP-46028-001.jpg",
+        "metadataDate": "2026-08-06T04:51:07.753Z",
+        "retrievedAt": "2026-12-01T08:36:43.460Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "518764394f8038806954c3933ed860a37bb46da5820e310415fb13d07540616a"
+    },
+    {
+      "id": "met:101653",
+      "title": "奶油色黑边系带踝靴",
+      "originalTitle": "Boots",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/101653",
+      "sourceKey": "met:101653",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "shoes"
+      ],
+      "styles": [
+        "retro"
+      ],
+      "tags": [
+        "奶油色缎面质感踝靴，黑色交叉饰边、前系带与弧形跟",
+        "1880",
+        "French",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-101653.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/101653",
+        "attribution": "Boots · 1880 · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · 37.144.23 · Gift of Susan Dwight Bliss, 1937 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "奶油色缎面质感踝靴，黑色交叉饰边、前系带与弧形跟",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/ci/web-large/37.144.23_S.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 101653,
+        "accessionNumber": "37.144.23",
+        "objectDate": "1880",
+        "culture": "French",
+        "medium": "silk",
+        "creditLine": "Gift of Susan Dwight Bliss, 1937",
+        "classification": "",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/101653",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/37.144.23_S.jpg",
+        "metadataDate": "2023-03-10T09:24:10.807Z",
+        "retrievedAt": "2026-12-01T08:36:43.461Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "b0a601822aa251fe109f11145d4f14ec05feb5b40150bd441c3441af08475b73"
+    },
+    {
+      "id": "met:101654",
+      "title": "奶油色黑纹高帮靴",
+      "originalTitle": "Boots",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/101654",
+      "sourceKey": "met:101654",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "shoes"
+      ],
+      "styles": [
+        "retro"
+      ],
+      "tags": [
+        "奶油色高帮靴，黑色锯齿状饰边与细长弧形鞋跟",
+        "1880",
+        "French",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-101654.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/101654",
+        "attribution": "Boots · 1880 · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · 37.144.24 · Gift of Susan Dwight Bliss, 1937 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "奶油色高帮靴，黑色锯齿状饰边与细长弧形鞋跟",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/ci/web-large/37.144.24_S.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 101654,
+        "accessionNumber": "37.144.24",
+        "objectDate": "1880",
+        "culture": "French",
+        "medium": "silk",
+        "creditLine": "Gift of Susan Dwight Bliss, 1937",
+        "classification": "",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/101654",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/37.144.24_S.jpg",
+        "metadataDate": "2023-03-10T09:24:10.807Z",
+        "retrievedAt": "2026-12-01T08:36:43.461Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "8582b4c4a86561d89c61bafaf5e20ed684f5b0b64772dbfdf8fe003d2b1c9bab"
+    },
+    {
+      "id": "met:104010",
+      "title": "棕色翻口高筒靴",
+      "originalTitle": "Boots",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/104010",
+      "sourceKey": "met:104010",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "shoes"
+      ],
+      "styles": [
+        "retro",
+        "minimal"
+      ],
+      "tags": [
+        "一双棕色高筒靴，宽翻口、低跟与简洁无花纹靴身",
+        "ca. 1830",
+        "British",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-104010.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/104010",
+        "attribution": "Boots · ca. 1830 · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · 1980.405a, b · Purchase, Gifts from various donors, 1980 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "一双棕色高筒靴，宽翻口、低跟与简洁无花纹靴身",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/ci/web-large/1980.405ab_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 104010,
+        "accessionNumber": "1980.405a, b",
+        "objectDate": "ca. 1830",
+        "culture": "British",
+        "medium": "leather",
+        "creditLine": "Purchase, Gifts from various donors, 1980",
+        "classification": "",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/104010",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/1980.405ab_F.jpg",
+        "metadataDate": "2020-10-07T04:34:10.107Z",
+        "retrievedAt": "2026-12-01T08:36:43.461Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "2ed06803e15f52ca9be5ef099c0ef47c979919cefb684ddf4f4bc244fa990dfa"
+    },
+    {
+      "id": "met:104017",
+      "title": "红黑拼色系带踝靴",
+      "originalTitle": "Boots",
+      "author": "制作者未署名（馆藏记录）",
+      "platform": "met",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/104017",
+      "sourceKey": "met:104017",
+      "batchId": "2026-12-01-met-cc0",
+      "status": "active",
+      "domains": [
+        "heritage"
+      ],
+      "types": [
+        "shoes"
+      ],
+      "styles": [
+        "retro"
+      ],
+      "tags": [
+        "红色帮面与黑色鞋头踝靴，前系带，一双不同角度展示",
+        "ca. 1870",
+        "American",
+        "The Met",
+        "大都会博物馆",
+        "CC0",
+        "开放授权"
+      ],
+      "image": "assets/curated-outfits/2026-12-01-met-cc0/met-104017.jpg",
+      "rights": {
+        "display": "redistributable",
+        "aiAllowed": true,
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions",
+        "evidenceUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/104017",
+        "attribution": "Boots · ca. 1870 · 制作者未署名（馆藏记录） · The Metropolitan Museum of Art · C.I.42.49.2a, b · Gift of Miss Beatrice C. Wilcox, 1942 · CC0 1.0",
+        "note": "逐件核验官方 API isPublicDomain=true，采用官方提供的 primaryImageSmall；CC0 开放图片可转载和改编。按用户明确选择作为服装参考，不自动调用 AI。"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-01",
+        "composition": "single",
+        "note": "红色帮面与黑色鞋头踝靴，前系带，一双不同角度展示",
+        "method": "下载官方 CC0 图片后逐件人工查看；按可见衣物分类",
+        "representativeImageUrl": "https://images.metmuseum.org/CRDImages/ci/web-large/CI42.49.2ab_F.jpg",
+        "licenseStatus": "verified-cc0",
+        "licenseReview": "官方物件 API 标记 isPublicDomain=true；官方 Open Access 条款指定 CC0；逐件授权快照与文件哈希留存。"
+      },
+      "provenance": {
+        "provider": "The Metropolitan Museum of Art",
+        "objectID": 104017,
+        "accessionNumber": "C.I.42.49.2a, b",
+        "objectDate": "ca. 1870",
+        "culture": "American",
+        "medium": "[no medium available]",
+        "creditLine": "Gift of Miss Beatrice C. Wilcox, 1942",
+        "classification": "",
+        "isPublicDomain": true,
+        "rightsAndReproduction": "",
+        "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/104017",
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ci/web-large/CI42.49.2ab_F.jpg",
+        "metadataDate": "2022-10-18T15:07:24.71Z",
+        "retrievedAt": "2026-12-01T08:36:43.461Z"
+      },
+      "popularity": {
+        "views": null,
+        "appreciations": null,
+        "observedAt": "2026-12-01",
+        "basis": "按授权和可见服装质量选取，非热门排名"
+      },
+      "sha256": "d1583980649ed2921ecbf6a0e192f7c487809827c46281fcd1f318f74d3d9f1d"
+    }
+  ]
+}

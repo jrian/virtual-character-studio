@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "batchId": "2026-12-03-collections-local",
+  "generatedAt": "2026-12-03T06:58:00Z",
+  "scope": "本机私人参考；不提交原图，不公开分享，不作为 AI 输入",
+  "collections": {
+    "pinterest": "https://www.pinterest.com/jrian0345/%E6%9C%8D%E8%A3%85/",
+    "behance": "https://www.behance.net/moodboard/227577155/-"
+  },
+  "items": [
+    {
+      "id": "pinterest:jrian0345-080db070f89b26af",
+      "title": "银灰透明面罩太空服概念",
+      "originalTitle": "Jouvinery F. spacesuit concept",
+      "author": "jrian（Pinterest 看板收藏者；原作者未确认）",
+      "authorType": "collector",
+      "platform": "pinterest",
+      "sourceUrl": "https://i.pinimg.com/originals/08/0d/b0/080db070f89b26af66cb4a1347279918.jpg",
+      "sourceKey": "pinterest:jrian0345-080db070f89b26af",
+      "domains": [
+        "art",
+        "game"
+      ],
+      "types": [
+        "onepiece",
+        "outerwear",
+        "accessories"
+      ],
+      "styles": [
+        "cyber",
+        "techwear",
+        "avantgarde"
+      ],
+      "tags": [
+        "银灰太空服",
+        "透明面罩",
+        "胸前标签",
+        "科技机能",
+        "科幻概念",
+        "Pinterest 收藏夹",
+        "私人参考"
+      ],
+      "image": "assets/curated-outfits/2026-12-03-collections/pinterest-jrian0345-1.jpg",
+      "thumb": "assets/curated-outfits/2026-12-03-collections/pinterest-jrian0345-1.jpg",
+      "localImage": "pinterest-jrian0345-1.jpg",
+      "sha256": "1cfac9c5d27ed669cc7e9a62d3f70f3178583e02b38caedfa68bbe6692e9f5e7",
+      "provenance": {
+        "provider": "Pinterest",
+        "board": "jrian0345/服装",
+        "boardUrl": "https://www.pinterest.com/jrian0345/%E6%9C%8D%E8%A3%85/",
+        "pinId": null,
+        "anonymousPinId": "e1_AfqPShwkKDMoc8-W3Oba8qLjvwVfAIncn3kV8keL5pOufM68k3hu",
+        "originalWorkUrl": null,
+        "originalImageUrl": "https://i.pinimg.com/originals/08/0d/b0/080db070f89b26af66cb4a1347279918.jpg",
+        "sourceRendition": "originals",
+        "sourceFormat": "jpg",
+        "sourceDimensions": "736x1096",
+        "sourceSha256": "1cfac9c5d27ed669cc7e9a62d3f70f3178583e02b38caedfa68bbe6692e9f5e7",
+        "displayFile": "pinterest-jrian0345-1.jpg",
+        "displaySha256": "1cfac9c5d27ed669cc7e9a62d3f70f3178583e02b38caedfa68bbe6692e9f5e7",
+        "displayBytes": 94559,
+        "displayDimensions": "736x1096",
+        "derivative": "原图直接使用（未缩放、未裁剪）",
+        "retrievedAt": "2026-12-03T06:58:00Z"
+      },
+      "rights": {
+        "display": "private-local",
+        "aiAllowed": false,
+        "license": "unverified",
+        "note": "仅本机私人参考；未取得公开转载许可；不提交 Git、不公开分享、不作为 AI 输入。",
+        "evidenceUrl": "https://www.pinterest.com/jrian0345/%E6%9C%8D%E8%A3%85/",
+        "attribution": "Pinterest 看板「服装」· 收藏者 jrian · 原作者未确认 · 图片含 Jouvinery F. 标识"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-03",
+        "method": "下载收藏夹条目原图后逐张人工查看；按可见服装分类，不鉴定年代、材质或真伪",
+        "composition": "single",
+        "note": "银灰半透明连体防护服、环形透明面罩、胸前标签与黑色手套；看板仅 1 个 Pin。",
+        "licenseStatus": "unverified-no-redistribution",
+        "licenseReview": "Pinterest 未提供逐图转载许可，原作者未确认；看板公开可见不等于可转载。"
+      },
+      "discovery": {
+        "platform": "pinterest",
+        "url": "https://www.pinterest.com/jrian0345/%E6%9C%8D%E8%A3%85/",
+        "collection": "服装",
+        "retrievedAt": "2026-12-03T06:58:00Z",
+        "note": "初次提取时公开页面显示 1 个 Pin。后续用 Pinterest 看板接口按图片地址匹配此条；公开结果未暴露可跳转的 Pin ID 或站外原作，原作者待确认。"
+      },
+      "batchId": "2026-12-03-collections-local",
+      "status": "active",
+      "private": true,
+      "localOnly": true
+    },
+    {
+      "id": "behance:90936657",
+      "title": "米白垂坠上衣与绿褐百褶长裙",
+      "originalTitle": "YIJIA FASHION DESIGN——《Leave blank》",
+      "author": "YIJIA LUO",
+      "authorType": "behance-creator",
+      "platform": "behance",
+      "sourceUrl": "https://www.behance.net/gallery/90936657/YIJIA-FASHION-DESIGNLeave-blank",
+      "sourceKey": "behance:90936657",
+      "domains": [
+        "art"
+      ],
+      "types": [
+        "tops",
+        "skirt"
+      ],
+      "styles": [
+        "minimal",
+        "traditional"
+      ],
+      "tags": [
+        "米白垂坠上衣",
+        "绿褐百褶长裙",
+        "红色腰带",
+        "留白",
+        "中国风",
+        "Behance 收藏夹",
+        "私人参考"
+      ],
+      "image": "assets/curated-outfits/2026-12-03-collections/behance-90936657.jpg",
+      "thumb": "assets/curated-outfits/2026-12-03-collections/behance-90936657.jpg",
+      "localImage": "behance-90936657.jpg",
+      "sha256": "4c01c6cad590074bd914918dc8e3daefb3a8a4d3279c04e857be5fb9a54e6241",
+      "provenance": {
+        "provider": "Behance",
+        "moodboard": "https://www.behance.net/moodboard/227577155/-",
+        "moodboardTitle": "服装",
+        "projectId": "90936657",
+        "originalImageUrl": "https://mir-s3-cdn-cf.behance.net/projects/source/8c71af90936657.Y3JvcCw1MjkyLDQxNDAsNDU4LDA.jpg",
+        "sourceRendition": "source",
+        "sourceFormat": "jpg",
+        "sourceDimensions": "5769x4140",
+        "sourceSha256": "636cb75427681ddb0bd2237fe5e6b5aba3e9cbb0b300abb95c1d922c58c51aa3",
+        "displayFile": "behance-90936657.jpg",
+        "displaySha256": "4c01c6cad590074bd914918dc8e3daefb3a8a4d3279c04e857be5fb9a54e6241",
+        "displayBytes": 117404,
+        "displayDimensions": "1400x1004",
+        "derivative": "最长边 1400px，JPEG q85 派生；未裁剪、未加水印",
+        "retrievedAt": "2026-12-03T06:58:00Z"
+      },
+      "rights": {
+        "display": "private-local",
+        "aiAllowed": false,
+        "license": "unverified",
+        "note": "仅本机私人参考；未取得公开转载许可；不提交 Git、不公开分享、不作为 AI 输入。",
+        "evidenceUrl": "https://www.behance.net/gallery/90936657/YIJIA-FASHION-DESIGNLeave-blank",
+        "attribution": "YIJIA FASHION DESIGN——《Leave blank》· YIJIA LUO · Behance · 未提供逐图转载许可"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-03",
+        "method": "下载收藏夹条目原图后逐张人工查看；按可见服装分类，不鉴定年代、材质或真伪",
+        "composition": "single",
+        "note": "米白垂坠长袖上衣、绿褐渐变百褶长裙、红色腰带；画面含作品名与 DESIGN: LUO YIJIA 字样。",
+        "licenseStatus": "unverified-no-redistribution",
+        "licenseReview": "Behance 项目页未提供可再分发许可；默认版权保留；仅本机私人参考。"
+      },
+      "discovery": {
+        "platform": "behance",
+        "url": "https://www.behance.net/moodboard/227577155/-",
+        "collection": "服装",
+        "retrievedAt": "2026-12-03T06:58:00Z",
+        "note": "用户提供的账号 Moodboard；该项目为其中 1 个条目。"
+      },
+      "batchId": "2026-12-03-collections-local",
+      "status": "active",
+      "private": true,
+      "localOnly": true
+    },
+    {
+      "id": "behance:182366143",
+      "title": "白色解构衬衫裙与墨镜造型",
+      "originalTitle": "服装模特 — AI绘画",
+      "author": "此刻成像 AIGC（Ersanshi）",
+      "authorType": "behance-creator",
+      "platform": "behance",
+      "sourceUrl": "https://www.behance.net/gallery/182366143/-AI",
+      "sourceKey": "behance:182366143",
+      "domains": [
+        "art"
+      ],
+      "types": [
+        "onepiece",
+        "tops"
+      ],
+      "styles": [
+        "minimal",
+        "avantgarde"
+      ],
+      "tags": [
+        "白色衬衫裙",
+        "荷叶边",
+        "束腰",
+        "黑色墨镜",
+        "AI 生成",
+        "Behance 收藏夹",
+        "私人参考"
+      ],
+      "image": "assets/curated-outfits/2026-12-03-collections/behance-182366143.jpg",
+      "thumb": "assets/curated-outfits/2026-12-03-collections/behance-182366143.jpg",
+      "localImage": "behance-182366143.jpg",
+      "sha256": "19040396081785e62504d61b9416f64556ed6d701273cb7200a42cdae4988d98",
+      "provenance": {
+        "provider": "Behance",
+        "moodboard": "https://www.behance.net/moodboard/227577155/-",
+        "moodboardTitle": "服装",
+        "projectId": "182366143",
+        "originalImageUrl": "https://mir-s3-cdn-cf.behance.net/projects/source/a9ce21182366143.Y3JvcCwxNDAwLDEwOTUsMCwyNw.png",
+        "sourceRendition": "source",
+        "sourceFormat": "png",
+        "sourceDimensions": "1400x2498",
+        "sourceSha256": "3f6edb8e38bf9d1f3465ade041254080e040433e95994f75234d979abd22cda4",
+        "displayFile": "behance-182366143.jpg",
+        "displaySha256": "19040396081785e62504d61b9416f64556ed6d701273cb7200a42cdae4988d98",
+        "displayBytes": 200801,
+        "displayDimensions": "784x1400",
+        "derivative": "最长边 1400px，PNG 转 JPEG q85 派生；未裁剪、未加水印",
+        "retrievedAt": "2026-12-03T06:58:00Z"
+      },
+      "rights": {
+        "display": "private-local",
+        "aiAllowed": false,
+        "license": "unverified",
+        "note": "仅本机私人参考；未取得公开转载许可；不提交 Git、不公开分享、不作为 AI 输入。",
+        "evidenceUrl": "https://www.behance.net/gallery/182366143/-AI",
+        "attribution": "服装模特 — AI绘画 · 此刻成像 AIGC · Behance · 未提供逐图转载许可"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-03",
+        "method": "下载收藏夹条目原图后逐张人工查看；按可见服装分类，不鉴定年代、材质或真伪",
+        "composition": "single",
+        "note": "白色解构衬衫裙、肩部荷叶边、束腰与黑色墨镜；页面标注 Midjourney，含 Mr.R 水印。",
+        "licenseStatus": "unverified-no-redistribution",
+        "licenseReview": "Behance 项目页未提供可再分发许可；默认版权保留；AI 生成图不改变版权状态；仅本机私人参考。"
+      },
+      "discovery": {
+        "platform": "behance",
+        "url": "https://www.behance.net/moodboard/227577155/-",
+        "collection": "服装",
+        "retrievedAt": "2026-12-03T06:58:00Z",
+        "note": "用户提供的账号 Moodboard；该项目为其中 1 个条目。"
+      },
+      "batchId": "2026-12-03-collections-local",
+      "status": "active",
+      "private": true,
+      "localOnly": true
+    },
+    {
+      "id": "behance:90937663",
+      "title": "灰蓝纹样披肩长裙与剑",
+      "originalTitle": "LUOYIJIA FASHION DESIGN ——《Like wind》",
+      "author": "YIJIA LUO",
+      "authorType": "behance-creator",
+      "platform": "behance",
+      "sourceUrl": "https://www.behance.net/gallery/90937663/LUOYIJIA-FASHION-DESIGN-Like-wind",
+      "sourceKey": "behance:90937663",
+      "domains": [
+        "art"
+      ],
+      "types": [
+        "outerwear",
+        "skirt",
+        "accessories"
+      ],
+      "styles": [
+        "avantgarde",
+        "traditional",
+        "fantasy"
+      ],
+      "tags": [
+        "灰蓝纹样披肩",
+        "长裙",
+        "剑道具",
+        "如风",
+        "Behance 收藏夹",
+        "私人参考"
+      ],
+      "image": "assets/curated-outfits/2026-12-03-collections/behance-90937663.jpg",
+      "thumb": "assets/curated-outfits/2026-12-03-collections/behance-90937663.jpg",
+      "localImage": "behance-90937663.jpg",
+      "sha256": "539774109b427a4b9f82fe432772bc60f5f775a20574912a24ffcc7718ff7167",
+      "provenance": {
+        "provider": "Behance",
+        "moodboard": "https://www.behance.net/moodboard/227577155/-",
+        "moodboardTitle": "服装",
+        "projectId": "90937663",
+        "originalImageUrl": "https://mir-s3-cdn-cf.behance.net/projects/source/c0c7cf90937663.Y3JvcCwzODQwLDMwMDMsMCw1NDE.jpg",
+        "sourceRendition": "source",
+        "sourceFormat": "jpg",
+        "sourceDimensions": "3840x5760",
+        "sourceSha256": "c2b28369e3e44c4fd65f19d2722fa0a970ee8bd6a1f94a588facc95723da7efa",
+        "displayFile": "behance-90937663.jpg",
+        "displaySha256": "539774109b427a4b9f82fe432772bc60f5f775a20574912a24ffcc7718ff7167",
+        "displayBytes": 274166,
+        "displayDimensions": "933x1400",
+        "derivative": "最长边 1400px，JPEG q85 派生；未裁剪、未加水印",
+        "retrievedAt": "2026-12-03T06:58:00Z"
+      },
+      "rights": {
+        "display": "private-local",
+        "aiAllowed": false,
+        "license": "unverified",
+        "note": "仅本机私人参考；未取得公开转载许可；不提交 Git、不公开分享、不作为 AI 输入。",
+        "evidenceUrl": "https://www.behance.net/gallery/90937663/LUOYIJIA-FASHION-DESIGN-Like-wind",
+        "attribution": "LUOYIJIA FASHION DESIGN ——《Like wind》· YIJIA LUO · Behance · 未提供逐图转载许可"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-03",
+        "method": "下载收藏夹条目原图后逐张人工查看；按可见服装分类，不鉴定年代、材质或真伪",
+        "composition": "single",
+        "note": "灰蓝白纹样披肩、黑色内搭、深色长裙与剑道具；戏剧化布光。",
+        "licenseStatus": "unverified-no-redistribution",
+        "licenseReview": "Behance 项目页未提供可再分发许可；默认版权保留；仅本机私人参考。"
+      },
+      "discovery": {
+        "platform": "behance",
+        "url": "https://www.behance.net/moodboard/227577155/-",
+        "collection": "服装",
+        "retrievedAt": "2026-12-03T06:58:00Z",
+        "note": "用户提供的账号 Moodboard；该项目为其中 1 个条目。"
+      },
+      "batchId": "2026-12-03-collections-local",
+      "status": "active",
+      "private": true,
+      "localOnly": true
+    },
+    {
+      "id": "behance:68262553",
+      "title": "灰色立领西装与宽腿裤",
+      "originalTitle": "DUST",
+      "author": "infundibulum",
+      "authorType": "behance-creator",
+      "platform": "behance",
+      "sourceUrl": "https://www.behance.net/gallery/68262553/DUST",
+      "sourceKey": "behance:68262553",
+      "domains": [
+        "daily"
+      ],
+      "types": [
+        "suit",
+        "outerwear",
+        "pants"
+      ],
+      "styles": [
+        "minimal",
+        "business"
+      ],
+      "tags": [
+        "灰色立领西装",
+        "宽腿裤",
+        "男装",
+        "极简",
+        "Behance 收藏夹",
+        "私人参考"
+      ],
+      "image": "assets/curated-outfits/2026-12-03-collections/behance-68262553.jpg",
+      "thumb": "assets/curated-outfits/2026-12-03-collections/behance-68262553.jpg",
+      "localImage": "behance-68262553.jpg",
+      "sha256": "e9a4550fcca21b3d8742c9d66bd496c2d1afc1684458c651b5d324cdad574384",
+      "provenance": {
+        "provider": "Behance",
+        "moodboard": "https://www.behance.net/moodboard/227577155/-",
+        "moodboardTitle": "服装",
+        "projectId": "68262553",
+        "originalImageUrl": "https://mir-s3-cdn-cf.behance.net/projects/source/28809468262553.Y3JvcCw0ODAwLDM3NTQsNDE1LDA.jpg",
+        "sourceRendition": "source",
+        "sourceFormat": "jpg",
+        "sourceDimensions": "5632x3755",
+        "sourceSha256": "1b093a7d893814740ef0a5626f8536cf32a3bb546b930a93815814f9a8a91a99",
+        "displayFile": "behance-68262553.jpg",
+        "displaySha256": "e9a4550fcca21b3d8742c9d66bd496c2d1afc1684458c651b5d324cdad574384",
+        "displayBytes": 221785,
+        "displayDimensions": "1400x933",
+        "derivative": "最长边 1400px，JPEG q85 派生；未裁剪、未加水印",
+        "retrievedAt": "2026-12-03T06:58:00Z"
+      },
+      "rights": {
+        "display": "private-local",
+        "aiAllowed": false,
+        "license": "unverified",
+        "note": "仅本机私人参考；未取得公开转载许可；不提交 Git、不公开分享、不作为 AI 输入。",
+        "evidenceUrl": "https://www.behance.net/gallery/68262553/DUST",
+        "attribution": "DUST · infundibulum · Behance · 未提供逐图转载许可"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-03",
+        "method": "下载收藏夹条目原图后逐张人工查看；按可见服装分类，不鉴定年代、材质或真伪",
+        "composition": "cropped",
+        "note": "灰色立领单排扣西装、同色宽腿裤、黑色内搭；头部裁切的中景。",
+        "licenseStatus": "unverified-no-redistribution",
+        "licenseReview": "Behance 项目页未提供可再分发许可；默认版权保留；仅本机私人参考。"
+      },
+      "discovery": {
+        "platform": "behance",
+        "url": "https://www.behance.net/moodboard/227577155/-",
+        "collection": "服装",
+        "retrievedAt": "2026-12-03T06:58:00Z",
+        "note": "用户提供的账号 Moodboard；该项目为其中 1 个条目。"
+      },
+      "batchId": "2026-12-03-collections-local",
+      "status": "active",
+      "private": true,
+      "localOnly": true
+    },
+    {
+      "id": "behance:196630449",
+      "title": "三套数字时装：黑风衣、红礼裙与银甲",
+      "originalTitle": "Phoenix - Digital Fashion Collection",
+      "author": "dev_vp",
+      "authorType": "behance-creator",
+      "platform": "behance",
+      "sourceUrl": "https://www.behance.net/gallery/196630449/Phoenix-Digital-Fashion-Collection",
+      "sourceKey": "behance:196630449",
+      "domains": [
+        "game",
+        "art"
+      ],
+      "types": [
+        "look",
+        "onepiece",
+        "outerwear",
+        "accessories"
+      ],
+      "styles": [
+        "cyber",
+        "fantasy",
+        "avantgarde"
+      ],
+      "tags": [
+        "黑色风衣",
+        "红色礼裙",
+        "银色机械甲",
+        "数字时装",
+        "Phoenix",
+        "Snezhana Paderina",
+        "Behance 收藏夹",
+        "私人参考"
+      ],
+      "image": "assets/curated-outfits/2026-12-03-collections/behance-196630449.jpg",
+      "thumb": "assets/curated-outfits/2026-12-03-collections/behance-196630449.jpg",
+      "localImage": "behance-196630449.jpg",
+      "sha256": "027fa0133bb6712c7cd9e84bf82e03689b4b2405f41f3b70198946ba2b950f1d",
+      "provenance": {
+        "provider": "Behance",
+        "moodboard": "https://www.behance.net/moodboard/227577155/-",
+        "moodboardTitle": "服装",
+        "projectId": "196630449",
+        "originalImageUrl": "https://mir-s3-cdn-cf.behance.net/projects/source/f21901196630449.Y3JvcCwxNjE2LDEyNjQsMCww.png",
+        "sourceRendition": "source",
+        "sourceFormat": "png",
+        "sourceDimensions": "1616x1264",
+        "sourceSha256": "bc1e5685692bb13a1b41da7bc30d2d68cdea9ebdd95bc86eac21a77a749338df",
+        "displayFile": "behance-196630449.jpg",
+        "displaySha256": "027fa0133bb6712c7cd9e84bf82e03689b4b2405f41f3b70198946ba2b950f1d",
+        "displayBytes": 268491,
+        "displayDimensions": "1400x1095",
+        "derivative": "最长边 1400px，PNG 转 JPEG q88 派生；未裁剪、未加水印",
+        "retrievedAt": "2026-12-03T06:58:00Z"
+      },
+      "rights": {
+        "display": "private-local",
+        "aiAllowed": false,
+        "license": "unverified",
+        "note": "仅本机私人参考；未取得公开转载许可；不提交 Git、不公开分享、不作为 AI 输入。",
+        "evidenceUrl": "https://www.behance.net/gallery/196630449/Phoenix-Digital-Fashion-Collection",
+        "attribution": "Phoenix - Digital Fashion Collection · dev_vp · Behance · 未提供逐图转载许可"
+      },
+      "review": {
+        "status": "image-reviewed",
+        "date": "2026-12-03",
+        "method": "下载收藏夹条目原图后逐张人工查看；按可见服装分类，不鉴定年代、材质或真伪",
+        "composition": "multi-look",
+        "note": "三套数字服装：黑色系带风衣、红色高领流苏礼裙、银色机械紧身甲；含 PHOENIX 标题排版。描述提到设计师 Snezhana Paderina。",
+        "licenseStatus": "unverified-no-redistribution",
+        "licenseReview": "Behance 项目页未提供可再分发许可；默认版权保留；仅本机私人参考。"
+      },
+      "discovery": {
+        "platform": "behance",
+        "url": "https://www.behance.net/moodboard/227577155/-",
+        "collection": "服装",
+        "retrievedAt": "2026-12-03T06:58:00Z",
+        "note": "用户提供的账号 Moodboard；该项目为其中 1 个条目。"
+      },
+      "batchId": "2026-12-03-collections-local",
+      "status": "active",
+      "private": true,
+      "localOnly": true
+    }
+  ]
+}

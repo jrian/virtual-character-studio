@@ -1,4 +1,5 @@
 dist/
+dist-local/
 node_modules/
 .DS_Store
 .impeccable/questions/
@@ -12,3 +13,6 @@ node_modules/
 .local-data/
 __pycache__/
 *.pyc
+
+# 2026-12-03 收藏夹直接参考：仅本机派生图，不提交 Git（原图未取得公开转载许可）
+assets/curated-outfits/2026-12-03-collections/

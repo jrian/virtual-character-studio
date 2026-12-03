@@ -1,0 +1,40 @@
+{
+  "domains": {
+    "daily": "日常与职业",
+    "game": "游戏与幻想",
+    "art": "艺术与先锋",
+    "stage": "影视与舞台",
+    "heritage": "历史与传统"
+  },
+  "types": {
+    "look": "整体造型 / 服装系列",
+    "tops": "上衣",
+    "pants": "裤装",
+    "skirt": "裙装",
+    "onepiece": "连体装",
+    "outerwear": "外套",
+    "suit": "套装",
+    "armor": "盔甲",
+    "cape": "披风",
+    "shoes": "鞋靴",
+    "accessories": "配饰",
+    "unknown": "待确认"
+  },
+  "styles": {
+    "minimal": "简约",
+    "casual": "休闲",
+    "business": "商务",
+    "street": "街头",
+    "sport": "运动",
+    "workwear": "工装",
+    "retro": "复古",
+    "traditional": "传统",
+    "gothic": "哥特",
+    "punk": "朋克",
+    "techwear": "科技机能",
+    "cyber": "赛博",
+    "fantasy": "奇幻",
+    "avantgarde": "先锋",
+    "unknown": "待确认"
+  }
+}

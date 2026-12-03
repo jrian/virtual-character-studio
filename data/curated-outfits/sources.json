@@ -1,0 +1,33 @@
+{
+  "behance": {
+    "name": "Behance",
+    "hosts": [
+      "www.behance.net",
+      "behance.net"
+    ],
+    "ingestion": "manual"
+  },
+  "pinterest": {
+    "name": "Pinterest",
+    "hosts": [
+      "www.pinterest.com",
+      "pinterest.com"
+    ],
+    "ingestion": "mcp"
+  },
+  "local": {
+    "name": "自有素材",
+    "hosts": [],
+    "ingestion": "manual"
+  },
+  "met": {
+    "name": "The Met 开放藏品",
+    "hosts": [
+      "www.metmuseum.org",
+      "collectionapi.metmuseum.org",
+      "images.metmuseum.org"
+    ],
+    "ingestion": "official-api-cc0",
+    "policyUrl": "https://www.metmuseum.org/policies/terms-and-conditions"
+  }
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "example:outfit-001",
+    "title": "示例服装（请替换，不计入正式库）",
+    "author": "作者姓名",
+    "platform": "behance",
+    "sourceUrl": "https://www.behance.net/gallery/123/example",
+    "sourceKey": "behance:123",
+    "batchId": "example-batch",
+    "status": "active",
+    "domains": [
+      "daily"
+    ],
+    "types": [
+      "look"
+    ],
+    "styles": [
+      "unknown"
+    ],
+    "tags": [],
+    "rights": {
+      "display": "source-only",
+      "aiAllowed": false,
+      "license": "unverified",
+      "evidenceUrl": ""
+    },
+    "review": {
+      "status": "pending",
+      "date": "2026-12-01",
+      "note": "待审核"
+    },
+    "popularity": {
+      "views": null,
+      "appreciations": null,
+      "observedAt": "2026-12-01",
+      "basis": "未核实"
+    }
+  }
+]

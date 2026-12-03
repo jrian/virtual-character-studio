@@ -26,7 +26,7 @@ npm start
 
 GitHub Pages 继续运行基础功能与参数捏脸，上传、AI 识图和预览只在本机完整版可用。在线旧档案可在「我的档案」导出，再在本机导入。
 
-端口被占用时：`npm run build` 后运行 `python3 studio_server.py --port 4175`，访问相应端口。纯静态开发使用 `npm run start:static`（4174）。
+端口被占用时，执行 `npm run build:local` 后运行 `python3 studio_server.py --local-collections --port 4175`，访问相应端口。纯静态开发使用 `npm run start:static`（4174）。
 
 Lovart 客户端固定上游版本，见 `vendor/lovart/UPSTREAM.json`；无需 Codex 技能目录。上游技能声明 MIT，许可证与来源随客户端保存。不会把第三方图库整库下载或发至 Lovart。
 
@@ -147,3 +147,10 @@ GitHub Actions 在 main 更新时运行生成逻辑测试，构建并部署 Page
 - 男装服饰集：接入 1,200 套，保留分类及关键词，图片原样从固定 GitHub 版本读取，显示作者与 CC BY-ND 4.0。该合集原图不自动传给 AI，也不出现在 Lovart 的传图清单里；基础设定和提示词使用服装描述标签。
 - 总计 1,504 条人物和 3,932 条服装记录。原有库存、分类、档案、连续浏览和四个独立弹窗保留；档案导入按素材 ID 恢复固定索引，避免伪造授权字段。
 - 未下载或镜像图片整库；具体素材来源和边界见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。新增元数据刷新命令：`node scripts/sync-male-libraries.mjs`。
+
+
+## 可扩容的跨平台服装来源库
+
+在服装图库展开「跨平台精选服装」，按领域／类型／风格筛选，支持跨库搜索与 JSON/CSV 个人导入。首批 100 条是来源初审索引，暂无确认可托管图片，不是已审核热门图片库。许可、热度限制、批次扩容与模板见 [服装库扩容指南](docs/服装库扩容指南.md)。
+
+2026-12-03 起，按用户提供的 Pinterest 看板（1 Pin）与 Behance Moodboard（5 个项目）直接加载 6 张本机收藏夹参考，不经过 Google Drive 转发。全部 `private-local`、`aiAllowed=false`、许可未确认；图片只在本机并已加入 `.gitignore`，公开构建 `npm run build` 生成的 `dist/` 只包含来源索引。含本机收藏图的预览由 `npm start` 构建到独立的 `dist-local/`，通过回环地址访问。服装参考库默认显示「我的收藏夹」，可切换到「旧版精选素材」或「个人导入素材」。2026-12-02 的 12 条私人 Drive 参考与读取代码保留在历史中，但前端不再加载。逐图证据、限制和测试见 [收藏夹直接参考](docs/2026-12-03-收藏夹直接参考.md)。

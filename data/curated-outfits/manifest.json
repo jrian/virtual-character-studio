@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "batches": [
+    {
+      "id": "2026-12-01-sources",
+      "path": "data/curated-outfits/batches/2026-12-01-sources.json",
+      "count": 100,
+      "date": "2026-12-01T03:10:02.618Z"
+    },
+    {
+      "id": "2026-12-01-visual-review",
+      "path": "data/curated-outfits/batches/2026-12-01-visual-review.json",
+      "count": 50,
+      "date": "2026-12-01T08:01:08.278Z"
+    },
+    {
+      "id": "2026-12-01-behance-review",
+      "path": "data/curated-outfits/batches/2026-12-01-behance-review.json",
+      "count": 50,
+      "date": "2026-12-01T08:18:03.062Z"
+    },
+    {
+      "id": "2026-12-01-pinterest-review-zh",
+      "path": "data/curated-outfits/batches/2026-12-01-pinterest-review-zh.json",
+      "count": 50,
+      "date": "2026-12-01T08:18:57.157Z"
+    },
+    {
+      "id": "2026-12-01-met-cc0",
+      "path": "data/curated-outfits/batches/2026-12-01-met-cc0.json",
+      "count": 24,
+      "date": "2026-12-01T08:36:43.501Z"
+    }
+  ],
+  "total": 124
+}

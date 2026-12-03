@@ -1,5 +1,6 @@
 """Local-only character studio. Python standard library + pinned official Lovart client."""
 from model_gateway import ModelGateway, ModelError
+from drive_private import DrivePrivate, DriveError
 import argparse
 import importlib.util
 import json
@@ -33,7 +34,9 @@ def load_env(path):
     """No shell execution or interpolation; environment takes precedence."""
     if not path.exists():
         return
-    allowed = {'LOVART_ACCESS_KEY', 'LOVART_SECRET_KEY', 'LOVART_PROJECT_ID'}
+    allowed = {'LOVART_ACCESS_KEY', 'LOVART_SECRET_KEY', 'LOVART_PROJECT_ID',
+               'GOOGLE_DRIVE_CLIENT_ID', 'GOOGLE_DRIVE_CLIENT_SECRET', 'GOOGLE_DRIVE_REFRESH_TOKEN',
+               'GOOGLE_DRIVE_ACCESS_TOKEN', 'GOOGLE_DRIVE_OUTFIT_FOLDER_ID'}
     for line in path.read_text().splitlines():
         if '=' not in line or line.lstrip().startswith('#'):
             continue
@@ -398,10 +401,12 @@ class Studio:
                     'warning': 'Lovart 返回了多张图片，仅采用第一张，请在项目中核对消耗。' if len(artifacts) > 1 else ''}, message='预览已生成，请对照参考图检查。')
 
 
-def handler_for(studio):
+def handler_for(studio, private=None, directory=ROOT / 'dist'):
+    private = private or DrivePrivate()
+
     class Handler(SimpleHTTPRequestHandler):
         def __init__(self, *args, **kwargs):
-            super().__init__(*args, directory=str(ROOT / 'dist'), **kwargs)
+            super().__init__(*args, directory=str(directory), **kwargs)
 
         def log_message(self, *args):
             pass  # Do not log user content, credentials or signed URLs.
@@ -428,6 +433,18 @@ def handler_for(studio):
                     self.send_json(studio.gateway.public())
                 elif path == '/api/health':
                     self.send_json(studio.health())
+                elif path == '/api/private-outfits':
+                    self.send_json(private.browser())
+                elif path.startswith('/api/private-outfits/media/'):
+                    ident = urllib.parse.unquote(path.removeprefix('/api/private-outfits/media/'))
+                    data, mime = private.media(ident)
+                    self.send_response(200)
+                    self.send_header('Content-Type', mime)
+                    self.send_header('Content-Length', str(len(data)))
+                    self.send_header('Cache-Control', 'private, no-store')
+                    self.send_header('X-Content-Type-Options', 'nosniff')
+                    self.end_headers()
+                    self.wfile.write(data)
                 elif path == '/api/jobs':
                     with studio.lock:
                         jobs = sorted(studio.data['jobs'].values(), key=lambda x: x['createdAt'], reverse=True)
@@ -455,8 +472,8 @@ def handler_for(studio):
                     self.wfile.write(data)
                 else:
                     super().do_GET()
-            except Problem as exc:
-                self.send_json({'error': str(exc)}, exc.status)
+            except (Problem, DriveError) as exc:
+                self.send_json({'error': str(exc)}, getattr(exc, 'status', 400))
 
         def do_POST(self):
             try:
@@ -505,10 +522,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--port', type=int, default=4173)
     parser.add_argument('--data-dir', default=str(ROOT / '.local-data'))
+    parser.add_argument('--local-collections', action='store_true', help='Serve the local preview build')
     args = parser.parse_args()
     load_env(ROOT / '.env.local')
     studio = Studio(args.data_dir)
-    server = ThreadingHTTPServer(('127.0.0.1', args.port), handler_for(studio))
+    directory = ROOT / ('dist-local' if args.local_collections else 'dist')
+    server = ThreadingHTTPServer(('127.0.0.1', args.port), handler_for(studio, directory=directory))
     print('角色工坊本机版：http://127.0.0.1:%d （Ctrl+C 停止）' % args.port, flush=True)
     print('AK/SK 仅在本机读取；未配置时仍可使用本地规则生成。', flush=True)
     try:
