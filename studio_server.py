@@ -401,12 +401,12 @@ class Studio:
                     'warning': 'Lovart 返回了多张图片，仅采用第一张，请在项目中核对消耗。' if len(artifacts) > 1 else ''}, message='预览已生成，请对照参考图检查。')
 
 
-def handler_for(studio, private=None):
+def handler_for(studio, private=None, directory=ROOT / 'dist'):
     private = private or DrivePrivate()
 
     class Handler(SimpleHTTPRequestHandler):
         def __init__(self, *args, **kwargs):
-            super().__init__(*args, directory=str(ROOT / 'dist'), **kwargs)
+            super().__init__(*args, directory=str(directory), **kwargs)
 
         def log_message(self, *args):
             pass  # Do not log user content, credentials or signed URLs.
@@ -522,10 +522,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--port', type=int, default=4173)
     parser.add_argument('--data-dir', default=str(ROOT / '.local-data'))
+    parser.add_argument('--local-collections', action='store_true', help='Serve the local preview build')
     args = parser.parse_args()
     load_env(ROOT / '.env.local')
     studio = Studio(args.data_dir)
-    server = ThreadingHTTPServer(('127.0.0.1', args.port), handler_for(studio))
+    directory = ROOT / ('dist-local' if args.local_collections else 'dist')
+    server = ThreadingHTTPServer(('127.0.0.1', args.port), handler_for(studio, directory=directory))
     print('角色工坊本机版：http://127.0.0.1:%d （Ctrl+C 停止）' % args.port, flush=True)
     print('AK/SK 仅在本机读取；未配置时仍可使用本地规则生成。', flush=True)
     try:

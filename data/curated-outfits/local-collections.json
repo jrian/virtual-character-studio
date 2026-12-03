@@ -15,7 +15,7 @@
       "author": "jrian（Pinterest 看板收藏者；原作者未确认）",
       "authorType": "collector",
       "platform": "pinterest",
-      "sourceUrl": "https://www.pinterest.com/jrian0345/%E6%9C%8D%E8%A3%85/",
+      "sourceUrl": "https://i.pinimg.com/originals/08/0d/b0/080db070f89b26af66cb4a1347279918.jpg",
       "sourceKey": "pinterest:jrian0345-080db070f89b26af",
       "domains": [
         "art",
@@ -48,7 +48,9 @@
         "provider": "Pinterest",
         "board": "jrian0345/服装",
         "boardUrl": "https://www.pinterest.com/jrian0345/%E6%9C%8D%E8%A3%85/",
-        "pinId": "e1_AfqPShwkKDMoc8-W3Oba8qLjvwVfAIncn3kV8keL5pOufM68k3hu",
+        "pinId": null,
+        "anonymousPinId": "e1_AfqPShwkKDMoc8-W3Oba8qLjvwVfAIncn3kV8keL5pOufM68k3hu",
+        "originalWorkUrl": null,
         "originalImageUrl": "https://i.pinimg.com/originals/08/0d/b0/080db070f89b26af66cb4a1347279918.jpg",
         "sourceRendition": "originals",
         "sourceFormat": "jpg",
@@ -83,7 +85,7 @@
         "url": "https://www.pinterest.com/jrian0345/%E6%9C%8D%E8%A3%85/",
         "collection": "服装",
         "retrievedAt": "2026-12-03T06:58:00Z",
-        "note": "用户提供的账号看板；页面显示 1 Pin。"
+        "note": "初次提取时公开页面显示 1 个 Pin。后续用 Pinterest 看板接口按图片地址匹配此条；公开结果未暴露可跳转的 Pin ID 或站外原作，原作者待确认。"
       },
       "batchId": "2026-12-03-collections-local",
       "status": "active",

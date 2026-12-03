@@ -35,3 +35,23 @@ test('local collection rows support type, style and keyword intersections',()=>{
   assert.equal(rows.filter(r=>r.rights.aiAllowed).length,0);
   assert.equal(rows.filter(r=>r.rights.display==='redistributable').length,0);
 });
+
+test('Pinterest source points to the individual image while original authorship remains unconfirmed',()=>{
+  const pin=doc.items.find(row=>row.platform==='pinterest');
+  assert.equal(pin.sourceUrl,pin.provenance.originalImageUrl);
+  assert.equal(pin.provenance.pinId,null);
+  assert.equal(pin.provenance.originalWorkUrl,null);
+  assert.equal(pin.authorType,'collector');
+  assert.notEqual(pin.sourceUrl,pin.discovery.url);
+});
+
+test('restricted collection files cannot be reused as public images or thumbnails in imports',()=>{
+  const privateImage=doc.items[0].image;
+  const record={...doc.items[0],rights:{display:'redistributable',aiAllowed:true,license:'CC0',evidenceUrl:'https://example.org/license'}};
+  const publicPath='assets/curated-outfits/public-batch/other.jpg';
+  for(const [image,thumb] of [[privateImage,publicPath],[publicPath,privateImage]]){
+    const errors=c.validate({...record,image,thumb});
+    assert.ok(errors.some(message=>message.includes('私人收藏夹图片')));
+  }
+  assert.deepEqual(c.validate({...record,image:publicPath,thumb:publicPath}),[]);
+});

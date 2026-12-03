@@ -14,6 +14,8 @@ function validate(row,dict=taxonomy){
  if(row.rights?.display==='source-only'&&(row.image||row.thumb||row.rights.aiAllowed))errors.push('仅来源记录不可包含图片或允许 AI 传图');
  if(row.rights?.display==='redistributable'&&(!safeURL(row.rights.evidenceUrl)||!row.rights.license||!/^assets\/curated-outfits\/[a-zA-Z0-9/_-]+\.(png|jpg|webp)$/.test(row.image||'')))errors.push('托管图片须有许可证据和库内安全路径');
  if(row.rights?.display==='redistributable'&&/^(unverified|unknown|all rights reserved)$/i.test(row.rights.license||''))errors.push('未确认或保留所有权利的许可不可标记为可转载');
+ const privateImages='assets/curated-outfits/2026-12-03-collections/';
+ if([row.image,row.thumb].some(value=>typeof value==='string'&&value.replace(/\/+/g,'/').startsWith(privateImages)))errors.push('私人收藏夹图片不可导入或用于 AI');
  if(row.thumb&&!/^assets\/curated-outfits\/[a-zA-Z0-9/_-]+\.(png|jpg|webp)$/.test(row.thumb))errors.push('缩略图路径无效');
  if(!row.review||!['source-reviewed','image-reviewed','pending'].includes(row.review.status))errors.push('缺少审核状态');
  return errors;
